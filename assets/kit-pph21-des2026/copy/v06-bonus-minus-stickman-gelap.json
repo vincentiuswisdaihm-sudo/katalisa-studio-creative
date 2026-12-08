@@ -2,13 +2,16 @@
   "kode": "V06",
   "nama_ad": "V06 · bonus bikin minus",
   "produk": "Kit PPh 21 Desember 2026",
-  "primary_text": "Ada karyawan dapat bonus tahun ini? PPh 21 Desembernya bisa minus, dan kelebihannya wajib dikembalikan.",
-  "headline": "Cek Lebih Potong PPh 21 Desember",
-  "description": "Rekonsiliasi per karyawan",
+  "primary_text": "HR/payroll, ada karyawan dapat bonus? PPh 21 Desember bisa lebih potong. Kit PPh 21 + BPA1: kertas kerja Excel per karyawan.",
+  "headline": "Kit PPh 21 Desember & BPA1 Siap Edit",
+  "description": "19 Word + 3 Excel, siap edit",
   "cta": "LEARN_MORE",
   "link": "",
-  "aset": ["video/v06-bonus-minus-stickman-gelap.mp4", "cover/v06-bonus-minus-cover.png"],
+  "aset": [
+    "video/v06-bonus-minus-stickman-gelap.mp4",
+    "cover/v06-bonus-minus-cover.png"
+  ],
   "ai_disclosure": "",
-  "status": "dari brief, belum dicocokkan dengan ad di Meta",
-  "tanggal": "2026-12-07"
+  "status": "copy revisi 8 Des, belum dicocokkan dengan ad di Meta (LAB_03)",
+  "tanggal": "2026-12-08"
 }
