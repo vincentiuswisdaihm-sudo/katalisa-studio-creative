@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-08 00:25 UTC",
+  "generated": "2026-12-08 00:28 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -14,6 +14,31 @@
       "width": 1254,
       "height": 1254,
       "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-hps-ppk/cover/v5-kata-senior-jangan-jadi-ppk-cover.jpg",
+      "produk": "kit-hps-ppk",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.18,
+      "sha256_12": "9dee24851aa2",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v5-kata-senior-jangan-jadi-ppk-cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-hps-ppk/video/v5-kata-senior-jangan-jadi-ppk.mp4",
+      "produk": "kit-hps-ppk",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 8.88,
+      "sha256_12": "8394dfb0802b",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v5-kata-senior-jangan-jadi-ppk.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 48.0,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-pph21-des2026/cover/v06-bonus-minus-cover.png",
