@@ -1,0 +1,44 @@
+{
+  "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
+  "branch": "main",
+  "generated": "2026-12-08 00:22 UTC",
+  "assets": [
+    {
+      "path": "assets/_brand/logo/katalisa-symbol.png",
+      "produk": "_brand",
+      "folder": "logo",
+      "type": "image",
+      "size_mb": 1.0,
+      "sha256_12": "d290184a60a6",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/_brand/logo/katalisa-symbol.png",
+      "width": 1254,
+      "height": 1254,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-pph21-des2026/cover/v06-bonus-minus-cover.png",
+      "produk": "kit-pph21-des2026",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 1.38,
+      "sha256_12": "b58a243533a3",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pph21-des2026/cover/v06-bonus-minus-cover.png",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-pph21-des2026/video/v06-bonus-minus-stickman-gelap.mp4",
+      "produk": "kit-pph21-des2026",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 30.57,
+      "sha256_12": "dbaa09a28d6b",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pph21-des2026/video/v06-bonus-minus-stickman-gelap.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 54.3,
+      "rasio": "9:16"
+    }
+  ]
+}
