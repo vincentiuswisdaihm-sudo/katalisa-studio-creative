@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-08 00:36 UTC · 5 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-08 00:48 UTC · 5 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -21,7 +21,7 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 
 | Ad | Primary text | Headline | Description | Status |
 |---|---|---|---|---|
-| V5 · kata senior jangan jadi PPK | Kata senior: jangan mau jadi PPK. Saat diperiksa, yang ditanya tanda tanganmu. Harga HPS-mu dari mana? | Harga HPS Ini dari Mana? | 20 Word + 3 Excel, siap edit | draft di Meta (LAB_02) |
+| V5 · kata senior jangan jadi PPK | PPK, saat diperiksa harga HPS-mu dari mana? Kit HPS PPK: register sumber harga, kertas kerja HPS, reviu KAK. Word & Excel. | Kit HPS PPK PerLKPP 3/2026 Siap Edit | 20 Word + 3 Excel, siap edit | draft di Meta (LAB_02), copy revisi 8 Des |
 
 ## kit-pph21-des2026
 
@@ -34,4 +34,4 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 
 | Ad | Primary text | Headline | Description | Status |
 |---|---|---|---|---|
-| V06 · bonus bikin minus | Ada karyawan dapat bonus tahun ini? PPh 21 Desembernya bisa minus, dan kelebihannya wajib dikembalikan. | Cek Lebih Potong PPh 21 Desember | Rekonsiliasi per karyawan | dari brief, belum dicocokkan dengan ad di Meta |
+| V06 · bonus bikin minus | HR/payroll, ada karyawan dapat bonus? PPh 21 Desember bisa lebih potong. Kit PPh 21 + BPA1: kertas kerja Excel per karyawan. | Kit PPh 21 Desember & BPA1 Siap Edit | 19 Word + 3 Excel, siap edit | copy revisi 8 Des, belum dicocokkan dengan ad di Meta (LAB_03) |
