@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-08 00:52 UTC",
+  "generated": "2026-12-09 04:33 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -39,6 +39,30 @@
       "height": 1920,
       "duration_s": 48.0,
       "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/image/preview-bump-efisiensi-lkjip.jpg",
+      "produk": "kit-lkjip-opd",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.19,
+      "sha256_12": "322f9600666c",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-bump-efisiensi-lkjip.jpg",
+      "width": 1600,
+      "height": 1203,
+      "rasio": "1600x1203"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/image/preview-kit-lkjip-isi.jpg",
+      "produk": "kit-lkjip-opd",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.28,
+      "sha256_12": "57b0304869eb",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-kit-lkjip-isi.jpg",
+      "width": 1600,
+      "height": 1089,
+      "rasio": "1600x1089"
     },
     {
       "path": "assets/kit-pph21-des2026/cover/v06-bonus-minus-cover.png",
