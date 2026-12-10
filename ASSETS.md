@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-10 06:22 UTC · 21 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-10 08:50 UTC · 22 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -38,11 +38,12 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | `elements/el09-d16-checklist-reviu-apip.png` | image | 1020x784 | - | 0.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el09-d16-checklist-reviu-apip.png) |
 | `elements/el10-d03-rencana-kerja-60-hari.png` | image | 1020x784 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el10-d03-rencana-kerja-60-hari.png) |
 | `elements/el11-isi-kit-folder-23-file.png` | image | 1020x925 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el11-isi-kit-folder-23-file.png) |
-| `image/i01-demo-excel-capaian-iku-otomatis.jpg` | image | 1:1 | - | 0.25 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i01-demo-excel-capaian-iku-otomatis.jpg) |
-| `image/i02-contoh-ppid-vs-kit-lkjip.jpg` | image | 1:1 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i02-contoh-ppid-vs-kit-lkjip.jpg) |
+| `image/i01-pain-kasubag-susun-dari-nol.jpg` | image | 1:1 | - | 0.23 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i01-pain-kasubag-susun-dari-nol.jpg) |
+| `image/i02-sol-template-bukan-dari-nol.jpg` | image | 1:1 | - | 0.24 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i02-sol-template-bukan-dari-nol.jpg) |
 | `image/preview-bump-efisiensi-lkjip.jpg` | image | 1600x1203 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-bump-efisiensi-lkjip.jpg) |
 | `image/preview-bump-gratis-workbook-renja.jpg` | image | 2874x1020 | - | 0.38 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-bump-gratis-workbook-renja.jpg) |
 | `image/preview-kit-lkjip-isi.jpg` | image | 1600x1089 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-kit-lkjip-isi.jpg) |
+| `video/v02-flat-explainer-musim-tumpuk-januari.mp4` | video | 9:16 | 58.5 dtk | 4.73 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v02-flat-explainer-musim-tumpuk-januari.mp4) |
 
 ## kit-pph21-des2026
 
