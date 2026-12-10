@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-09 04:33 UTC",
+  "generated": "2026-12-10 06:17 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -41,6 +41,162 @@
       "rasio": "9:16"
     },
     {
+      "path": "assets/kit-lkjip-opd/elements/el01-e01-kalkulator-iku-fokus.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.13,
+      "sha256_12": "3b7b7229f756",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el01-e01-kalkulator-iku-fokus.png",
+      "width": 1020,
+      "height": 399,
+      "rasio": "1020x399"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el02-e01-rekap-target-realisasi.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.12,
+      "sha256_12": "9191b7a642c2",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el02-e01-rekap-target-realisasi.png",
+      "width": 1020,
+      "height": 325,
+      "rasio": "1020x325"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el03-e01-ringkasan-hasil.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.07,
+      "sha256_12": "0177e5be4474",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el03-e01-ringkasan-hasil.png",
+      "width": 1020,
+      "height": 219,
+      "rasio": "1020x219"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el04-e02-kalender-tenggat.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.1,
+      "sha256_12": "1f54e8facd16",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el04-e02-kalender-tenggat.png",
+      "width": 1020,
+      "height": 327,
+      "rasio": "1020x327"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el05-e02-register-tenggat.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.07,
+      "sha256_12": "c74ff56b6c1d",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el05-e02-register-tenggat.png",
+      "width": 1020,
+      "height": 202,
+      "rasio": "1020x202"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el06-bump-excel-efisiensi.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.11,
+      "sha256_12": "96c32b1b193d",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el06-bump-excel-efisiensi.png",
+      "width": 1020,
+      "height": 418,
+      "rasio": "1020x418"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el07-d11-tabel-deviasi-iku.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.17,
+      "sha256_12": "5277a6f8858a",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el07-d11-tabel-deviasi-iku.png",
+      "width": 1020,
+      "height": 784,
+      "rasio": "1020x784"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el08-d11-analisis-efisiensi.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.18,
+      "sha256_12": "9c9e1f0b8384",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el08-d11-analisis-efisiensi.png",
+      "width": 1020,
+      "height": 784,
+      "rasio": "1020x784"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el09-d16-checklist-reviu-apip.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.16,
+      "sha256_12": "85ebdac99939",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el09-d16-checklist-reviu-apip.png",
+      "width": 1020,
+      "height": 784,
+      "rasio": "1020x784"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el10-d03-rencana-kerja-60-hari.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.2,
+      "sha256_12": "7fd0b8da2ece",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el10-d03-rencana-kerja-60-hari.png",
+      "width": 1020,
+      "height": 784,
+      "rasio": "1020x784"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/elements/el11-isi-kit-folder-23-file.png",
+      "produk": "kit-lkjip-opd",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "922f3fd7abf3",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el11-isi-kit-folder-23-file.png",
+      "width": 1020,
+      "height": 925,
+      "rasio": "1020x925"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/image/i01-demo-excel-capaian-iku-otomatis.jpg",
+      "produk": "kit-lkjip-opd",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.25,
+      "sha256_12": "cd046d39bf51",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i01-demo-excel-capaian-iku-otomatis.jpg",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/image/i02-contoh-ppid-vs-kit-lkjip.jpg",
+      "produk": "kit-lkjip-opd",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.22,
+      "sha256_12": "49c5177db165",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i02-contoh-ppid-vs-kit-lkjip.jpg",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
       "path": "assets/kit-lkjip-opd/image/preview-bump-efisiensi-lkjip.jpg",
       "produk": "kit-lkjip-opd",
       "folder": "image",
@@ -51,6 +207,18 @@
       "width": 1600,
       "height": 1203,
       "rasio": "1600x1203"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/image/preview-bump-gratis-workbook-renja.jpg",
+      "produk": "kit-lkjip-opd",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.38,
+      "sha256_12": "06d28726a9b8",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-bump-gratis-workbook-renja.jpg",
+      "width": 2874,
+      "height": 1020,
+      "rasio": "2874x1020"
     },
     {
       "path": "assets/kit-lkjip-opd/image/preview-kit-lkjip-isi.jpg",
