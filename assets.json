@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-10 06:22 UTC",
+  "generated": "2026-12-10 08:50 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -173,27 +173,27 @@
       "rasio": "1020x925"
     },
     {
-      "path": "assets/kit-lkjip-opd/image/i01-demo-excel-capaian-iku-otomatis.jpg",
+      "path": "assets/kit-lkjip-opd/image/i01-pain-kasubag-susun-dari-nol.jpg",
       "produk": "kit-lkjip-opd",
       "folder": "image",
       "type": "image",
-      "size_mb": 0.25,
-      "sha256_12": "cd046d39bf51",
-      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i01-demo-excel-capaian-iku-otomatis.jpg",
-      "width": 1080,
-      "height": 1080,
+      "size_mb": 0.23,
+      "sha256_12": "93062372b10e",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i01-pain-kasubag-susun-dari-nol.jpg",
+      "width": 1024,
+      "height": 1024,
       "rasio": "1:1"
     },
     {
-      "path": "assets/kit-lkjip-opd/image/i02-contoh-ppid-vs-kit-lkjip.jpg",
+      "path": "assets/kit-lkjip-opd/image/i02-sol-template-bukan-dari-nol.jpg",
       "produk": "kit-lkjip-opd",
       "folder": "image",
       "type": "image",
-      "size_mb": 0.22,
-      "sha256_12": "49c5177db165",
-      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i02-contoh-ppid-vs-kit-lkjip.jpg",
-      "width": 1080,
-      "height": 1080,
+      "size_mb": 0.24,
+      "sha256_12": "38cee79885fa",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/i02-sol-template-bukan-dari-nol.jpg",
+      "width": 1024,
+      "height": 1024,
       "rasio": "1:1"
     },
     {
@@ -231,6 +231,19 @@
       "width": 1600,
       "height": 1089,
       "rasio": "1600x1089"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/video/v02-flat-explainer-musim-tumpuk-januari.mp4",
+      "produk": "kit-lkjip-opd",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 4.73,
+      "sha256_12": "4668150bc212",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v02-flat-explainer-musim-tumpuk-januari.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 58.5,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-pph21-des2026/cover/v06-bonus-minus-cover.png",
