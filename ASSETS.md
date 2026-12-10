@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-10 08:52 UTC · 22 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-10 16:52 UTC · 41 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -57,3 +57,27 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | Ad | Primary text | Headline | Description | Status |
 |---|---|---|---|---|
 | V06 · bonus bikin minus | HR/payroll, ada karyawan dapat bonus? PPh 21 Desember bisa lebih potong. Kit PPh 21 + BPA1: kertas kerja Excel per karyawan. | Kit PPh 21 Desember & BPA1 Siap Edit | 19 Word + 3 Excel, siap edit | copy revisi 8 Des, belum dicocokkan dengan ad di Meta (LAB_03) |
+
+## kit-swakelola-ppk
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `elements/el01-isi-kit-6-folder-22-file.png` | image | 1020x867 | - | 0.24 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el01-isi-kit-6-folder-22-file.png) |
+| `elements/el02-d04-kak-swakelola-tipe-i-iv.png` | image | 1020x768 | - | 0.33 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el02-d04-kak-swakelola-tipe-i-iv.png) |
+| `elements/el03-d10-sk-tim-swakelola.png` | image | 1020x735 | - | 0.24 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el03-d10-sk-tim-swakelola.png) |
+| `elements/el04-d11-kontrak-tipe-ii-iv.png` | image | 1020x768 | - | 0.25 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el04-d11-kontrak-tipe-ii-iv.png) |
+| `elements/el05-d14-laporan-kemajuan.png` | image | 1020x547 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el05-d14-laporan-kemajuan.png) |
+| `elements/el06-d15-rekap-biaya-realisasi.png` | image | 1020x549 | - | 0.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el06-d15-rekap-biaya-realisasi.png) |
+| `elements/el07-d16-register-bukti-harian.png` | image | 1020x549 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el07-d16-register-bukti-harian.png) |
+| `elements/el08-d17-checklist-pengawasan.png` | image | 1020x768 | - | 0.25 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el08-d17-checklist-pengawasan.png) |
+| `elements/el09-d19-ba-serah-terima.png` | image | 1020x783 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el09-d19-ba-serah-terima.png) |
+| `elements/el10-d19-uraian-hasil-pekerjaan.png` | image | 1020x783 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el10-d19-uraian-hasil-pekerjaan.png) |
+| `elements/el11-e02-tracker-status-dokumen.png` | image | 1020x494 | - | 0.11 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el11-e02-tracker-status-dokumen.png) |
+| `elements/el12-d08-reviu-kak-rab-pagu.png` | image | 1020x549 | - | 0.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el12-d08-reviu-kak-rab-pagu.png) |
+| `elements/el13-folder-01-persiapan.png` | image | 1020x377 | - | 0.09 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el13-folder-01-persiapan.png) |
+| `elements/el14-d03-penilaian-kelayakan-tipe.png` | image | 1020x474 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/elements/el14-d03-penilaian-kelayakan-tipe.png) |
+| `image/i03a-swakelola-2026-bast-laporan-akhir.jpg` | image | 1:1 | - | 0.24 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/image/i03a-swakelola-2026-bast-laporan-akhir.jpg) |
+| `image/i03b-pemeriksa-berkasnya-mana.jpg` | image | 1:1 | - | 0.23 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/image/i03b-pemeriksa-berkasnya-mana.jpg) |
+| `image/i04-pemeriksa-tanya-kenapa-swakelola.jpg` | image | 1:1 | - | 0.25 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/image/i04-pemeriksa-tanya-kenapa-swakelola.jpg) |
+| `image/preview-bump-gratis-kit-ppk-akhir-tahun.jpg` | image | 2000x1413 | - | 0.5 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/image/preview-bump-gratis-kit-ppk-akhir-tahun.jpg) |
+| `image/preview-bump-kurva-s.jpg` | image | 2000x1413 | - | 0.35 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/image/preview-bump-kurva-s.jpg) |
