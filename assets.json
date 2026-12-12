@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-10 16:52 UTC",
+  "generated": "2026-12-12 09:18 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -28,6 +28,18 @@
       "rasio": "9:16"
     },
     {
+      "path": "assets/kit-hps-ppk/cover/v6-paket-balik-dari-ukpbj-cover.jpg",
+      "produk": "kit-hps-ppk",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.3,
+      "sha256_12": "38b25b3be09e",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v6-paket-balik-dari-ukpbj-cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
       "path": "assets/kit-hps-ppk/video/v5-kata-senior-jangan-jadi-ppk.mp4",
       "produk": "kit-hps-ppk",
       "folder": "video",
@@ -38,6 +50,19 @@
       "width": 1080,
       "height": 1920,
       "duration_s": 48.0,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-hps-ppk/video/v6-paket-balik-dari-ukpbj.mp4",
+      "produk": "kit-hps-ppk",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 8.14,
+      "sha256_12": "9757722f9bee",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v6-paket-balik-dari-ukpbj.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 44.9,
       "rasio": "9:16"
     },
     {
@@ -517,6 +542,25 @@
       "status": "draft di Meta (LAB_02), copy revisi 8 Des",
       "tanggal": "2026-12-08",
       "path": "assets/kit-hps-ppk/copy/v5-kata-senior-jangan-jadi-ppk.json",
+      "produk_slug": "kit-hps-ppk"
+    },
+    {
+      "kode": "V6",
+      "nama_ad": "V6 - LOSS - Paket Balik dari UKPBJ",
+      "produk": "Kit HPS dan Persiapan Pengadaan PPK",
+      "primary_text": "PPK, paket persiapanmu dikembalikan UKPBJ karena HPS atau lampirannya? Kit HPS PPK: alat Excel penanda komponen HPS terlarang, register sumber harga, daftar lampiran ke UKPBJ, dan rancangan Kontrak dengan kalkulator jaminan. 20 Word + 3 Excel, mengacu PerLKPP 3/2026.",
+      "headline": "Kit HPS PPK Siap Reviu UKPBJ",
+      "description": "Lihat contoh isinya dulu",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-hps-persiapan-pengadaan-ppk",
+      "aset": [
+        "video/v6-paket-balik-dari-ukpbj.mp4",
+        "cover/v6-paket-balik-dari-ukpbj-cover.jpg"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft di Meta (LAB_02)",
+      "tanggal": "2026-12-12",
+      "path": "assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json",
       "produk_slug": "kit-hps-ppk"
     },
     {
