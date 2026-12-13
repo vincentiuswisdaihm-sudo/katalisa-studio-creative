@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-13 17:40 UTC",
+  "generated": "2026-12-13 17:44 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -522,6 +522,30 @@
       "width": 2000,
       "height": 1413,
       "rasio": "2000x1413"
+    },
+    {
+      "path": "assets/kit-usul-mutasi-pns/cover/c1-kunci-10-tahun-cover.jpg",
+      "produk": "kit-usul-mutasi-pns",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.23,
+      "sha256_12": "055584ec0327",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/cover/c1-kunci-10-tahun-cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-usul-mutasi-pns/cover/c7-lebih-sulit-dari-tes-masuk-cover.jpg",
+      "produk": "kit-usul-mutasi-pns",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.16,
+      "sha256_12": "abfd49aa6abe",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/cover/c7-lebih-sulit-dari-tes-masuk-cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-usul-mutasi-pns/elements/el01-isi-kit-8-folder-27-file.png",

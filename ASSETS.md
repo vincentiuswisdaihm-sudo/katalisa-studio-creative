@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-13 17:40 UTC · 67 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-13 17:44 UTC · 69 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -89,6 +89,8 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
+| `cover/c1-kunci-10-tahun-cover.jpg` | image | 9:16 | - | 0.23 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/cover/c1-kunci-10-tahun-cover.jpg) |
+| `cover/c7-lebih-sulit-dari-tes-masuk-cover.jpg` | image | 9:16 | - | 0.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/cover/c7-lebih-sulit-dari-tes-masuk-cover.jpg) |
 | `elements/el01-isi-kit-8-folder-27-file.png` | image | 1020x753 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el01-isi-kit-8-folder-27-file.png) |
 | `elements/el02-e01-cek-tanggal-5-tahun.png` | image | 1020x386 | - | 0.09 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el02-e01-cek-tanggal-5-tahun.png) |
 | `elements/el03-e02-tenggat-15-hari-kerja-bkn.png` | image | 1020x386 | - | 0.08 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el03-e02-tenggat-15-hari-kerja-bkn.png) |
