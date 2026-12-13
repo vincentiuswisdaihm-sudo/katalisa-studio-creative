@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-13 17:23 UTC · 64 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-13 17:36 UTC · 67 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -105,8 +105,11 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | `elements/el14-d22-cek-kebutuhan-jabatan.png` | image | 1020x914 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el14-d22-cek-kebutuhan-jabatan.png) |
 | `elements/el15-d23-naskah-lobi.png` | image | 1020x946 | - | 0.35 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el15-d23-naskah-lobi.png) |
 | `image/after-pns-pulang-disambut-keluarga.jpg` | image | 1364x1023 | - | 0.23 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/after-pns-pulang-disambut-keluarga.jpg) |
+| `image/foto-guru-pns-rindu-keluarga-ai.jpg` | image | 1364x1023 | - | 0.21 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/foto-guru-pns-rindu-keluarga-ai.jpg) |
 | `image/hero-k1-pns-jauh-keluarga.jpg` | image | 682x512 | - | 0.07 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/hero-k1-pns-jauh-keluarga.jpg) |
 | `image/hero-k2-pns-antre-berkas-bkd.jpg` | image | 1364x1023 | - | 0.18 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/hero-k2-pns-antre-berkas-bkd.jpg) |
+| `image/i01-formasinya-penuh-kamu-punya-hitungannya.jpg` | image | 4:5 | - | 0.31 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/i01-formasinya-penuh-kamu-punya-hitungannya.jpg) |
+| `image/i02-sudah-5-tahun-masih-pulang-sebulan-sekali.jpg` | image | 4:5 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/i02-sudah-5-tahun-masih-pulang-sebulan-sekali.jpg) |
 | `image/mockup-produk-kit-usul-mutasi-pns-ai.jpg` | image | 1075x716 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/mockup-produk-kit-usul-mutasi-pns-ai.jpg) |
 | `image/visual-real-bump-kalkulator-biaya-mutasi.jpg` | image | 2000x1250 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/visual-real-bump-kalkulator-biaya-mutasi.jpg) |
 | `image/visual-real-isi-kit-excel-folder-word.jpg` | image | 2000x1250 | - | 0.4 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/visual-real-isi-kit-excel-folder-word.jpg) |
