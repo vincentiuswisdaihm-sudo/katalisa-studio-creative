@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-13 17:23 UTC",
+  "generated": "2026-12-13 17:36 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -716,6 +716,18 @@
       "rasio": "1364x1023"
     },
     {
+      "path": "assets/kit-usul-mutasi-pns/image/foto-guru-pns-rindu-keluarga-ai.jpg",
+      "produk": "kit-usul-mutasi-pns",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.21,
+      "sha256_12": "468f013433ee",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/foto-guru-pns-rindu-keluarga-ai.jpg",
+      "width": 1364,
+      "height": 1023,
+      "rasio": "1364x1023"
+    },
+    {
       "path": "assets/kit-usul-mutasi-pns/image/hero-k1-pns-jauh-keluarga.jpg",
       "produk": "kit-usul-mutasi-pns",
       "folder": "image",
@@ -738,6 +750,30 @@
       "width": 1364,
       "height": 1023,
       "rasio": "1364x1023"
+    },
+    {
+      "path": "assets/kit-usul-mutasi-pns/image/i01-formasinya-penuh-kamu-punya-hitungannya.jpg",
+      "produk": "kit-usul-mutasi-pns",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.31,
+      "sha256_12": "b18267f1dbce",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/i01-formasinya-penuh-kamu-punya-hitungannya.jpg",
+      "width": 1080,
+      "height": 1350,
+      "rasio": "4:5"
+    },
+    {
+      "path": "assets/kit-usul-mutasi-pns/image/i02-sudah-5-tahun-masih-pulang-sebulan-sekali.jpg",
+      "produk": "kit-usul-mutasi-pns",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.27,
+      "sha256_12": "4ffe013d1651",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/i02-sudah-5-tahun-masih-pulang-sebulan-sekali.jpg",
+      "width": 1080,
+      "height": 1350,
+      "rasio": "4:5"
     },
     {
       "path": "assets/kit-usul-mutasi-pns/image/mockup-produk-kit-usul-mutasi-pns-ai.jpg",
