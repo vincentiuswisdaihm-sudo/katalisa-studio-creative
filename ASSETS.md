@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-12 09:18 UTC · 43 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-13 11:18 UTC · 64 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -84,6 +84,32 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | `image/i04-pemeriksa-tanya-kenapa-swakelola.jpg` | image | 1:1 | - | 0.25 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/image/i04-pemeriksa-tanya-kenapa-swakelola.jpg) |
 | `image/preview-bump-gratis-kit-ppk-akhir-tahun.jpg` | image | 2000x1413 | - | 0.5 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/image/preview-bump-gratis-kit-ppk-akhir-tahun.jpg) |
 | `image/preview-bump-kurva-s.jpg` | image | 2000x1413 | - | 0.35 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-swakelola-ppk/image/preview-bump-kurva-s.jpg) |
+
+## kit-usul-mutasi-pns
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `elements/el01-isi-kit-8-folder-27-file.png` | image | 1020x753 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el01-isi-kit-8-folder-27-file.png) |
+| `elements/el02-e01-cek-tanggal-5-tahun.png` | image | 1020x386 | - | 0.09 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el02-e01-cek-tanggal-5-tahun.png) |
+| `elements/el03-e02-tenggat-15-hari-kerja-bkn.png` | image | 1020x386 | - | 0.08 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el03-e02-tenggat-15-hari-kerja-bkn.png) |
+| `elements/el04-e03-hitung-kebutuhan-jabatan.png` | image | 1020x452 | - | 0.08 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el04-e03-hitung-kebutuhan-jabatan.png) |
+| `elements/el05-d03-glosarium-permenpanrb-18.png` | image | 1020x838 | - | 0.33 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el05-d03-glosarium-permenpanrb-18.png) |
+| `elements/el06-d04-daftar-periksa-kesiapan.png` | image | 1020x914 | - | 0.29 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el06-d04-daftar-periksa-kesiapan.png) |
+| `elements/el07-d08-sop-urutan-pengajuan.png` | image | 1020x744 | - | 0.23 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el07-d08-sop-urutan-pengajuan.png) |
+| `elements/el08-d12-surat-permohonan.png` | image | 1020x946 | - | 0.3 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el08-d12-surat-permohonan.png) |
+| `elements/el09-d13-surat-persetujuan-menerima.png` | image | 1020x914 | - | 0.34 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el09-d13-surat-persetujuan-menerima.png) |
+| `elements/el10-d14-surat-persetujuan-melepas.png` | image | 1020x946 | - | 0.34 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el10-d14-surat-persetujuan-melepas.png) |
+| `elements/el11-d17-anjab-abk-jabatan-tujuan.png` | image | 1020x686 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el11-d17-anjab-abk-jabatan-tujuan.png) |
+| `elements/el12-d18-log-pelacak-berkas.png` | image | 1020x609 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el12-d18-log-pelacak-berkas.png) |
+| `elements/el13-d21-strategi-persetujuan.png` | image | 1020x914 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el13-d21-strategi-persetujuan.png) |
+| `elements/el14-d22-cek-kebutuhan-jabatan.png` | image | 1020x914 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el14-d22-cek-kebutuhan-jabatan.png) |
+| `elements/el15-d23-naskah-lobi.png` | image | 1020x946 | - | 0.35 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/elements/el15-d23-naskah-lobi.png) |
+| `image/after-pns-pulang-disambut-keluarga.jpg` | image | 1364x1023 | - | 0.23 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/after-pns-pulang-disambut-keluarga.jpg) |
+| `image/hero-k1-pns-jauh-keluarga.jpg` | image | 682x512 | - | 0.07 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/hero-k1-pns-jauh-keluarga.jpg) |
+| `image/hero-k2-pns-antre-berkas-bkd.jpg` | image | 1364x1023 | - | 0.18 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/hero-k2-pns-antre-berkas-bkd.jpg) |
+| `image/mockup-produk-kit-usul-mutasi-pns-ai.jpg` | image | 1075x716 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/mockup-produk-kit-usul-mutasi-pns-ai.jpg) |
+| `image/visual-real-bump-kalkulator-biaya-mutasi.jpg` | image | 2000x1250 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/visual-real-bump-kalkulator-biaya-mutasi.jpg) |
+| `image/visual-real-isi-kit-excel-folder-word.jpg` | image | 2000x1250 | - | 0.4 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/visual-real-isi-kit-excel-folder-word.jpg) |
 
 ## ⚠️ Perlu dibereskan
 
