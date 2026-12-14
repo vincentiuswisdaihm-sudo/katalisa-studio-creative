@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-13 17:58 UTC",
+  "generated": "2026-12-14 08:50 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -40,6 +40,18 @@
       "rasio": "9:16"
     },
     {
+      "path": "assets/kit-hps-ppk/cover/v8-baru-dapat-sk-ppk-cover.jpg",
+      "produk": "kit-hps-ppk",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.17,
+      "sha256_12": "6017cb14c320",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v8-baru-dapat-sk-ppk-cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
       "path": "assets/kit-hps-ppk/video/v5-kata-senior-jangan-jadi-ppk.mp4",
       "produk": "kit-hps-ppk",
       "folder": "video",
@@ -63,6 +75,19 @@
       "width": 1080,
       "height": 1920,
       "duration_s": 44.9,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-hps-ppk/video/v8-baru-dapat-sk-ppk.mp4",
+      "produk": "kit-hps-ppk",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 15.41,
+      "sha256_12": "c0f54ea1d4d1",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v8-baru-dapat-sk-ppk.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 43.9,
       "rasio": "9:16"
     },
     {
@@ -873,6 +898,25 @@
       "status": "draft di Meta (LAB_02)",
       "tanggal": "2026-12-12",
       "path": "assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json",
+      "produk_slug": "kit-hps-ppk"
+    },
+    {
+      "kode": "V8",
+      "nama_ad": "V8 - PAIN - Baru Dapat SK PPK",
+      "produk": "Kit HPS dan Persiapan Pengadaan PPK",
+      "primary_text": "Baru dapat SK PPK untuk TA 2027? Paket pertamamu datang lebih cepat, dan yang tanda tangan HPS itu kamu.\nKit HPS & Persiapan Pengadaan PPK berisi:\n✅ Folder 00: urutan kerja dari anggaran sampai penyampaian ke UKPBJ\n✅ Kertas Kerja HPS + Register Sumber Harga\n✅ Excel E01 penanda biaya tak terduga, biaya lain-lain, PPh\n✅ Nota UKPBJ & Paket Bukti Audit APIP\n20 Word + 3 Excel, siap edit, mengacu PerLKPP 3/2026.",
+      "headline": "Kit HPS untuk PPK Baru · PerLKPP 3/2026",
+      "description": "20 Word + 3 Excel, siap edit",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-hps-persiapan-pengadaan-ppk",
+      "aset": [
+        "video/v8-baru-dapat-sk-ppk.mp4",
+        "cover/v8-baru-dapat-sk-ppk-cover.jpg"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft di Meta (LAB_02)",
+      "tanggal": "2026-12-14",
+      "path": "assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json",
       "produk_slug": "kit-hps-ppk"
     },
     {

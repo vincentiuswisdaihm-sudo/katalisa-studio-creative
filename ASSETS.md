@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-13 17:58 UTC · 69 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-14 08:50 UTC · 71 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -16,8 +16,10 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 |---|---|---|---|---|---|
 | `cover/v5-kata-senior-jangan-jadi-ppk-cover.jpg` | image | 9:16 | - | 0.18 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v5-kata-senior-jangan-jadi-ppk-cover.jpg) |
 | `cover/v6-paket-balik-dari-ukpbj-cover.jpg` | image | 9:16 | - | 0.3 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v6-paket-balik-dari-ukpbj-cover.jpg) |
+| `cover/v8-baru-dapat-sk-ppk-cover.jpg` | image | 9:16 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v8-baru-dapat-sk-ppk-cover.jpg) |
 | `video/v5-kata-senior-jangan-jadi-ppk.mp4` | video | 9:16 | 48.0 dtk | 8.88 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v5-kata-senior-jangan-jadi-ppk.mp4) |
 | `video/v6-paket-balik-dari-ukpbj.mp4` | video | 9:16 | 44.9 dtk | 8.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v6-paket-balik-dari-ukpbj.mp4) |
+| `video/v8-baru-dapat-sk-ppk.mp4` | video | 9:16 | 43.9 dtk | 15.41 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v8-baru-dapat-sk-ppk.mp4) |
 
 ### Copy Meta
 
@@ -25,6 +27,13 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 |---|---|---|---|---|
 | V5 · kata senior jangan jadi PPK | PPK, saat diperiksa harga HPS-mu dari mana? Kit HPS PPK: register sumber harga, kertas kerja HPS, reviu KAK. Word & Excel. | Kit HPS PPK PerLKPP 3/2026 Siap Edit | 20 Word + 3 Excel, siap edit | draft di Meta (LAB_02), copy revisi 8 Des |
 | V6 - LOSS - Paket Balik dari UKPBJ | PPK, paket persiapanmu dikembalikan UKPBJ karena HPS atau lampirannya? Kit HPS PPK: alat Excel penanda komponen HPS terlarang, register sumber harga, daftar lampiran ke UKPBJ, dan rancangan Kontrak dengan kalkulator jaminan. 20 Word + 3 Excel, mengacu PerLKPP 3/2026. | Kit HPS PPK Siap Reviu UKPBJ | Lihat contoh isinya dulu | draft di Meta (LAB_02) |
+| V8 - PAIN - Baru Dapat SK PPK | Baru dapat SK PPK untuk TA 2027? Paket pertamamu datang lebih cepat, dan yang tanda tangan HPS itu kamu.
+Kit HPS & Persiapan Pengadaan PPK berisi:
+✅ Folder 00: urutan kerja dari anggaran sampai penyampaian ke UKPBJ
+✅ Kertas Kerja HPS + Register Sumber Harga
+✅ Excel E01 penanda biaya tak terduga, biaya lain-lain, PPh
+✅ Nota UKPBJ & Paket Bukti Audit APIP
+20 Word + 3 Excel, siap edit, mengacu PerLKPP 3/2026. | Kit HPS untuk PPK Baru · PerLKPP 3/2026 | 20 Word + 3 Excel, siap edit | draft di Meta (LAB_02) |
 
 ## kit-lkjip-opd
 
@@ -119,3 +128,4 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 ## ⚠️ Perlu dibereskan
 
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
+- assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
