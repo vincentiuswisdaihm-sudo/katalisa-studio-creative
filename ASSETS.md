@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-14 08:50 UTC · 71 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-16 10:12 UTC · 92 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -69,6 +69,32 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | Ad | Primary text | Headline | Description | Status |
 |---|---|---|---|---|
 | V06 · bonus bikin minus | HR/payroll, ada karyawan dapat bonus? PPh 21 Desember bisa lebih potong. Kit PPh 21 + BPA1: kertas kerja Excel per karyawan. | Kit PPh 21 Desember & BPA1 Siap Edit | 19 Word + 3 Excel, siap edit | copy revisi 8 Des, belum dicocokkan dengan ad di Meta (LAB_03) |
+
+## kit-rup-2027
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `elements/el01-folder-9-folder-32-file.png` | image | 16:9 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el01-folder-9-folder-32-file.png) |
+| `elements/el02-e02-jadwal-kendali-31-des.jpg` | image | 2000x1250 | - | 0.3 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el02-e02-jadwal-kendali-31-des.jpg) |
+| `elements/el03-e01-dashboard-kendali.png` | image | 16:9 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el03-e01-dashboard-kendali.png) |
+| `elements/el04-e03-periksa-sirup.png` | image | 16:9 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el04-e03-periksa-sirup.png) |
+| `elements/el05-d23-checklist-akun-inaproc-h1.png` | image | 1754x1241 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el05-d23-checklist-akun-inaproc-h1.png) |
+| `elements/el05-d23-checklist-akun-inaproc-h2.png` | image | 1754x1241 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el05-d23-checklist-akun-inaproc-h2.png) |
+| `elements/el06-d24-uji-konsistensi-rup-anggaran-h1.png` | image | 1754x1241 | - | 0.25 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el06-d24-uji-konsistensi-rup-anggaran-h1.png) |
+| `elements/el06-d24-uji-konsistensi-rup-anggaran-h2.png` | image | 1754x1241 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el06-d24-uji-konsistensi-rup-anggaran-h2.png) |
+| `elements/el07-e04-pemilihan-dini.png` | image | 16:9 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el07-e04-pemilihan-dini.png) |
+| `elements/el08-d17-ba-revisi-rup-h1.png` | image | 1241x1754 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el08-d17-ba-revisi-rup-h1.png) |
+| `elements/el08-d17-ba-revisi-rup-h2.png` | image | 1241x1754 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el08-d17-ba-revisi-rup-h2.png) |
+| `elements/el09-d21-surat-penetapan-ppk-h1.png` | image | 1754x1241 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el09-d21-surat-penetapan-ppk-h1.png) |
+| `elements/el09-d21-surat-penetapan-ppk-h2.png` | image | 1754x1241 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el09-d21-surat-penetapan-ppk-h2.png) |
+| `elements/el10-d03-rencana-kerja-30-hari-h1.png` | image | 1241x1754 | - | 0.36 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el10-d03-rencana-kerja-30-hari-h1.png) |
+| `elements/el10-d03-rencana-kerja-30-hari-h2.png` | image | 1241x1754 | - | 0.29 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el10-d03-rencana-kerja-30-hari-h2.png) |
+| `elements/el11-d14-draft-rup-daftar-paket-h1.png` | image | 1754x1241 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el11-d14-draft-rup-daftar-paket-h1.png) |
+| `elements/el11-d14-draft-rup-daftar-paket-h2.png` | image | 1754x1241 | - | 0.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/elements/el11-d14-draft-rup-daftar-paket-h2.png) |
+| `image/hero-ai-tim-ppk-kit-rup-2027.jpg` | image | 1364x1023 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/image/hero-ai-tim-ppk-kit-rup-2027.jpg) |
+| `image/mockup-ai-kit-rup-2027.jpg` | image | 1075x716 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/image/mockup-ai-kit-rup-2027.jpg) |
+| `image/visual-real-bump-kurva-s.jpg` | image | 2000x1250 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/image/visual-real-bump-kurva-s.jpg) |
+| `image/visual-real-e02-jadwal-kendali-31-des.jpg` | image | 2000x1250 | - | 0.3 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/image/visual-real-e02-jadwal-kendali-31-des.jpg) |
 
 ## kit-swakelola-ppk
 
