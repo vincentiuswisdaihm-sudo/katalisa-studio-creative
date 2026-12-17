@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-16 10:18 UTC · 92 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-17 02:42 UTC · 94 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -17,9 +17,11 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | `cover/v5-kata-senior-jangan-jadi-ppk-cover.jpg` | image | 9:16 | - | 0.18 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v5-kata-senior-jangan-jadi-ppk-cover.jpg) |
 | `cover/v6-paket-balik-dari-ukpbj-cover.jpg` | image | 9:16 | - | 0.3 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v6-paket-balik-dari-ukpbj-cover.jpg) |
 | `cover/v8-baru-dapat-sk-ppk-cover.jpg` | image | 9:16 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v8-baru-dapat-sk-ppk-cover.jpg) |
+| `cover/v9-se-lkpp-6-2026-persiapan-2027-cover.jpg` | image | 9:16 | - | 0.29 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/cover/v9-se-lkpp-6-2026-persiapan-2027-cover.jpg) |
 | `video/v5-kata-senior-jangan-jadi-ppk.mp4` | video | 9:16 | 48.0 dtk | 8.88 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v5-kata-senior-jangan-jadi-ppk.mp4) |
 | `video/v6-paket-balik-dari-ukpbj.mp4` | video | 9:16 | 44.9 dtk | 8.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v6-paket-balik-dari-ukpbj.mp4) |
 | `video/v8-baru-dapat-sk-ppk.mp4` | video | 9:16 | 43.9 dtk | 15.41 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v8-baru-dapat-sk-ppk.mp4) |
+| `video/v9-se-lkpp-6-2026-persiapan-2027.mp4` | video | 9:16 | 30.0 dtk | 29.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-hps-ppk/video/v9-se-lkpp-6-2026-persiapan-2027.mp4) |
 
 ### Copy Meta
 
@@ -34,6 +36,13 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 ✅ Excel E01 penanda biaya tak terduga, biaya lain-lain, PPh
 ✅ Nota UKPBJ & Paket Bukti Audit APIP
 20 Word + 3 Excel, siap edit, mengacu PerLKPP 3/2026. | Kit HPS untuk PPK Baru · PerLKPP 3/2026 | 20 Word + 3 Excel, siap edit | draft di Meta (LAB_02) |
+| V9 - AUTH - SE LKPP 6/2026 Persiapan 2027 | PPK, SE Kepala LKPP 6/2026 minta persiapan pengadaan 2027 dimulai segera, supaya kontrak bisa ditandatangani awal 2027.
+Kit HPS & Persiapan Pengadaan PPK berisi:
+✅ Kertas Kerja HPS + Register Sumber Harga, tinggal isi kolom kuning
+✅ Excel E01 penanda biaya tak terduga, biaya lain-lain, PPh
+✅ Nota UKPBJ & Paket Bukti Audit APIP
+✅ Rencana Kerja 30 Hari Persiapan Paket
+20 Word + 3 Excel, siap edit, mengacu PerLKPP 3/2026. | Kit HPS PPK · Siap Paket TA 2027 | 20 Word + 3 Excel, siap edit | draft di Meta (LAB_02) |
 
 ## kit-lkjip-opd
 
@@ -155,3 +164,4 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
+- assets/kit-hps-ppk/copy/v9-se-lkpp-6-2026-persiapan-2027.json: primary_text 422 karakter (batas 125)
