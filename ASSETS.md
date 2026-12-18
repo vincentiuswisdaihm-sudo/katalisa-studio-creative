@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-17 02:55 UTC · 94 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-18 09:28 UTC · 95 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -159,6 +159,7 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | `image/mockup-produk-kit-usul-mutasi-pns-ai.jpg` | image | 1075x716 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/mockup-produk-kit-usul-mutasi-pns-ai.jpg) |
 | `image/visual-real-bump-kalkulator-biaya-mutasi.jpg` | image | 2000x1250 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/visual-real-bump-kalkulator-biaya-mutasi.jpg) |
 | `image/visual-real-isi-kit-excel-folder-word.jpg` | image | 2000x1250 | - | 0.4 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/visual-real-isi-kit-excel-folder-word.jpg) |
+| `video/c8-katanya-wajib-ordal-1080x1920.mp4` | video | 9:16 | 28.7 dtk | 25.32 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/video/c8-katanya-wajib-ordal-1080x1920.mp4) |
 
 ## ⚠️ Perlu dibereskan
 

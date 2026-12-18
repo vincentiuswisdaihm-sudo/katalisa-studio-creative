@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-17 02:55 UTC",
+  "generated": "2026-12-18 09:28 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -1136,6 +1136,19 @@
       "width": 2000,
       "height": 1250,
       "rasio": "2000x1250"
+    },
+    {
+      "path": "assets/kit-usul-mutasi-pns/video/c8-katanya-wajib-ordal-1080x1920.mp4",
+      "produk": "kit-usul-mutasi-pns",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 25.32,
+      "sha256_12": "ca67d4d92ddb",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/video/c8-katanya-wajib-ordal-1080x1920.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 28.7,
+      "rasio": "9:16"
     }
   ],
   "copy": [
