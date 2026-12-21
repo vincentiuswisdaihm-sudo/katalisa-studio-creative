@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-18 09:28 UTC",
+  "generated": "2026-12-21 11:16 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -344,6 +344,30 @@
       "height": 1920,
       "duration_s": 54.3,
       "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-renja-2028/image/i01-sol-before-after-excel.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "04a0a458fdf1",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i01-sol-before-after-excel.jpg",
+      "width": 1080,
+      "height": 1350,
+      "rasio": "4:5"
+    },
+    {
+      "path": "assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.27,
+      "sha256_12": "5e104ef91139",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg",
+      "width": 1080,
+      "height": 1350,
+      "rasio": "4:5"
     },
     {
       "path": "assets/kit-rup-2027/elements/el01-folder-9-folder-32-file.png",
@@ -1246,6 +1270,44 @@
       "tanggal": "2026-12-08",
       "path": "assets/kit-pph21-des2026/copy/v06-bonus-minus-stickman-gelap.json",
       "produk_slug": "kit-pph21-des2026"
+    },
+    {
+      "kode": "I1",
+      "nama_ad": "I1 - SOL - Before After Excel",
+      "produk": "Kit Renja 2028 Selaras Renstra",
+      "awareness": "Solution-aware",
+      "primary_text": "Tim perencana OPD: isi Renstra dan Renja 2028 di Excel ini, yang tidak sejalan langsung ditandai PERIKSA.\n\nYang ditandai:\n✅ Target Renja 2028 beda dari target Renstra\n✅ Kegiatan tanpa program induk di Renstra\n✅ Pagu program melebihi pagu Renstra\n✅ Ringkasan jumlah temuan\n\nPlus template Renja 6 bab dan checklist sebelum input SIPD.",
+      "headline": "Excel Cek Keselarasan Renstra-Renja",
+      "description": "Lihat cara kerjanya dulu",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-renja-2028-selaras-renstra",
+      "aset": [
+        "image/i01-sol-before-after-excel.jpg"
+      ],
+      "ai_disclosure": "OPT_OUT",
+      "status": "draft, disetujui Cen 21 Des (kartu)",
+      "tanggal": "2026-12-21",
+      "path": "assets/kit-renja-2028/copy/i01-sol-before-after-excel.json",
+      "produk_slug": "kit-renja-2028"
+    },
+    {
+      "kode": "I2",
+      "nama_ad": "I2 - PROD - Grid Isi Kit",
+      "produk": "Kit Renja 2028 Selaras Renstra",
+      "awareness": "Product-aware",
+      "primary_text": "Kit Renja 2028 Selaras Renstra untuk Kasubbag Perencanaan OPD: 9 file siap edit, Word, Excel, dan panduan PDF.\n\n✅ Excel cek keselarasan Renstra-Renja 2028\n✅ Template Renja OPD 6 bab\n✅ Checklist rancangan awal sebelum input SIPD\n✅ Checklist evaluasi Bappeda\n🎁 Bonus: template Renstra per bab + Excel evaluasi Renja triwulan (E.81/E.55)",
+      "headline": "Kit Renja 2028 Mengacu Permendagri 86",
+      "description": "6 Word + 2 Excel + panduan PDF",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-renja-2028-selaras-renstra",
+      "aset": [
+        "image/i02-prod-grid-isi-kit.jpg"
+      ],
+      "ai_disclosure": "OPT_OUT",
+      "status": "draft, disetujui Cen 21 Des (kartu)",
+      "tanggal": "2026-12-21",
+      "path": "assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json",
+      "produk_slug": "kit-renja-2028"
     }
   ]
 }
