@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-21 11:26 UTC · 107 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-21 15:41 UTC · 109 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -95,6 +95,8 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/logo.png) |
 | `image/i01-sol-before-after-excel.jpg` | image | 4:5 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i01-sol-before-after-excel.jpg) |
 | `image/i02-prod-grid-isi-kit.jpg` | image | 4:5 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg) |
+| `image/i1-sol-ai-daekan.jpg` | image | 1:1 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i1-sol-ai-daekan.jpg) |
+| `image/i2-prod-ai-daekan.jpg` | image | 1:1 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i2-prod-ai-daekan.jpg) |
 
 ### Copy Meta
 

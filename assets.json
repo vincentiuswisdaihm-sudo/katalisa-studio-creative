@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-21 11:26 UTC",
+  "generated": "2026-12-21 15:41 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -488,6 +488,30 @@
       "width": 1080,
       "height": 1350,
       "rasio": "4:5"
+    },
+    {
+      "path": "assets/kit-renja-2028/image/i1-sol-ai-daekan.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.28,
+      "sha256_12": "11d1889a6465",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i1-sol-ai-daekan.jpg",
+      "width": 1024,
+      "height": 1024,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-renja-2028/image/i2-prod-ai-daekan.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "544313bd0253",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i2-prod-ai-daekan.jpg",
+      "width": 1024,
+      "height": 1024,
+      "rasio": "1:1"
     },
     {
       "path": "assets/kit-rup-2027/elements/el01-folder-9-folder-32-file.png",
@@ -1404,9 +1428,10 @@
       "aset": [
         "image/i01-sol-before-after-excel.jpg"
       ],
-      "ai_disclosure": "OPT_OUT",
+      "ai_disclosure": "OPT_IN",
       "status": "draft, disetujui Cen 21 Des (kartu)",
       "tanggal": "2026-12-21",
+      "image_file": "image/i1-sol-ai-daekan.jpg",
       "path": "assets/kit-renja-2028/copy/i01-sol-before-after-excel.json",
       "produk_slug": "kit-renja-2028"
     },
@@ -1423,9 +1448,10 @@
       "aset": [
         "image/i02-prod-grid-isi-kit.jpg"
       ],
-      "ai_disclosure": "OPT_OUT",
+      "ai_disclosure": "OPT_IN",
       "status": "draft, disetujui Cen 21 Des (kartu)",
       "tanggal": "2026-12-21",
+      "image_file": "image/i2-prod-ai-daekan.jpg",
       "path": "assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json",
       "produk_slug": "kit-renja-2028"
     }
