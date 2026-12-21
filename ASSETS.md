@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-18 09:28 UTC · 95 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-21 11:16 UTC · 97 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -78,6 +78,34 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | Ad | Primary text | Headline | Description | Status |
 |---|---|---|---|---|
 | V06 · bonus bikin minus | HR/payroll, ada karyawan dapat bonus? PPh 21 Desember bisa lebih potong. Kit PPh 21 + BPA1: kertas kerja Excel per karyawan. | Kit PPh 21 Desember & BPA1 Siap Edit | 19 Word + 3 Excel, siap edit | copy revisi 8 Des, belum dicocokkan dengan ad di Meta (LAB_03) |
+
+## kit-renja-2028
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `image/i01-sol-before-after-excel.jpg` | image | 4:5 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i01-sol-before-after-excel.jpg) |
+| `image/i02-prod-grid-isi-kit.jpg` | image | 4:5 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg) |
+
+### Copy Meta
+
+| Ad | Primary text | Headline | Description | Status |
+|---|---|---|---|---|
+| I1 - SOL - Before After Excel | Tim perencana OPD: isi Renstra dan Renja 2028 di Excel ini, yang tidak sejalan langsung ditandai PERIKSA.
+
+Yang ditandai:
+✅ Target Renja 2028 beda dari target Renstra
+✅ Kegiatan tanpa program induk di Renstra
+✅ Pagu program melebihi pagu Renstra
+✅ Ringkasan jumlah temuan
+
+Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselarasan Renstra-Renja | Lihat cara kerjanya dulu | draft, disetujui Cen 21 Des (kartu) |
+| I2 - PROD - Grid Isi Kit | Kit Renja 2028 Selaras Renstra untuk Kasubbag Perencanaan OPD: 9 file siap edit, Word, Excel, dan panduan PDF.
+
+✅ Excel cek keselarasan Renstra-Renja 2028
+✅ Template Renja OPD 6 bab
+✅ Checklist rancangan awal sebelum input SIPD
+✅ Checklist evaluasi Bappeda
+🎁 Bonus: template Renstra per bab + Excel evaluasi Renja triwulan (E.81/E.55) | Kit Renja 2028 Mengacu Permendagri 86 | 6 Word + 2 Excel + panduan PDF | draft, disetujui Cen 21 Des (kartu) |
 
 ## kit-rup-2027
 
@@ -163,6 +191,8 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 
 ## ⚠️ Perlu dibereskan
 
+- assets/kit-renja-2028/copy/i01-sol-before-after-excel.json: primary_text 332 karakter (batas 125)
+- assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json: primary_text 334 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v9-se-lkpp-6-2026-persiapan-2027.json: primary_text 422 karakter (batas 125)
