@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-21 11:16 UTC · 97 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-21 11:26 UTC · 107 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -83,6 +83,16 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
+| `elements/el01-cek-indikator.png` | image | 960x400 | - | 0.06 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el01-cek-indikator.png) |
+| `elements/el02-renja-cek-sasaran.png` | image | 960x421 | - | 0.06 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el02-renja-cek-sasaran.png) |
+| `elements/el03-cek-program-pagu.png` | image | 960x400 | - | 0.05 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el03-cek-program-pagu.png) |
+| `elements/el04-ringkasan-3-temuan.png` | image | 960x400 | - | 0.04 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el04-ringkasan-3-temuan.png) |
+| `elements/el05-ringkasan-0-temuan.png` | image | 960x400 | - | 0.04 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el05-ringkasan-0-temuan.png) |
+| `elements/el06-d01-template-renja-hal1.png` | image | 935x1210 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el06-d01-template-renja-hal1.png) |
+| `elements/el07-d01-template-renja-hal2.png` | image | 935x1210 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el07-d01-template-renja-hal2.png) |
+| `elements/el08-d02-checklist-sipd.png` | image | 910x1287 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el08-d02-checklist-sipd.png) |
+| `elements/img-mockup.png` | image | 1075x716 | - | 0.57 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/img-mockup.png) |
+| `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/logo.png) |
 | `image/i01-sol-before-after-excel.jpg` | image | 4:5 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i01-sol-before-after-excel.jpg) |
 | `image/i02-prod-grid-isi-kit.jpg` | image | 4:5 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg) |
 
@@ -191,8 +201,8 @@ Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselara
 
 ## ⚠️ Perlu dibereskan
 
-- assets/kit-renja-2028/copy/i01-sol-before-after-excel.json: primary_text 332 karakter (batas 125)
-- assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json: primary_text 334 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v9-se-lkpp-6-2026-persiapan-2027.json: primary_text 422 karakter (batas 125)
+- assets/kit-renja-2028/copy/i01-sol-before-after-excel.json: primary_text 332 karakter (batas 125)
+- assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json: primary_text 334 karakter (batas 125)
