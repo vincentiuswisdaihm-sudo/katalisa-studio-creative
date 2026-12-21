@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-21 15:41 UTC · 109 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-21 17:05 UTC · 111 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -97,6 +97,8 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | `image/i02-prod-grid-isi-kit.jpg` | image | 4:5 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg) |
 | `image/i1-sol-ai-daekan.jpg` | image | 1:1 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i1-sol-ai-daekan.jpg) |
 | `image/i2-prod-ai-daekan.jpg` | image | 1:1 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i2-prod-ai-daekan.jpg) |
+| `video/kit-renja-demo-bgm.mp4` | video | 16:9 | 40.1 dtk | 18.64 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/video/kit-renja-demo-bgm.mp4) |
+| `video/kit-renja-demo-poster.jpg` | image | 16:9 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/video/kit-renja-demo-poster.jpg) |
 
 ### Copy Meta
 

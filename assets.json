@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-21 15:41 UTC",
+  "generated": "2026-12-21 17:05 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -512,6 +512,31 @@
       "width": 1024,
       "height": 1024,
       "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-renja-2028/video/kit-renja-demo-bgm.mp4",
+      "produk": "kit-renja-2028",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 18.64,
+      "sha256_12": "68b228c304f3",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/video/kit-renja-demo-bgm.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 40.1,
+      "rasio": "16:9"
+    },
+    {
+      "path": "assets/kit-renja-2028/video/kit-renja-demo-poster.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "video",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "d5684db0b07d",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/video/kit-renja-demo-poster.jpg",
+      "width": 1920,
+      "height": 1080,
+      "rasio": "16:9"
     },
     {
       "path": "assets/kit-rup-2027/elements/el01-folder-9-folder-32-file.png",
