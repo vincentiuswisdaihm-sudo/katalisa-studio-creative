@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-22 12:42 UTC · 123 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-22 15:57 UTC · 124 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -51,6 +51,7 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | `image/img01-ai-saldo-bku-rekening-koran.jpg` | image | 1:1 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-ai-saldo-bku-rekening-koran.jpg) |
 | `image/img01-contr-tiga-angka.jpg` | image | 1:1 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg) |
 | `image/img01b-ai-tiga-angka-satu-dapur.jpg` | image | 1:1 | - | 0.21 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01b-ai-tiga-angka-satu-dapur.jpg) |
+| `image/img02-isi-kit-10-file-flatlay.jpg` | image | 1:1 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img02-isi-kit-10-file-flatlay.jpg) |
 | `image/img02-pv-isi-10-file.jpg` | image | 1:1 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img02-pv-isi-10-file.jpg) |
 | `video/vid-a-emo-biar-tenang.mp4` | video | 9:16 | 43.5 dtk | 2.37 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-a-emo-biar-tenang.mp4) |
 | `video/vid-a-thumb.jpg` | image | 9:16 | - | 0.08 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-a-thumb.jpg) |

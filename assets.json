@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-22 12:42 UTC",
+  "generated": "2026-12-22 15:57 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -149,6 +149,18 @@
       "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01b-ai-tiga-angka-satu-dapur.jpg",
       "width": 1024,
       "height": 1024,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img02-isi-kit-10-file-flatlay.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.28,
+      "sha256_12": "6981c0e546a8",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img02-isi-kit-10-file-flatlay.jpg",
+      "width": 1080,
+      "height": 1080,
       "rasio": "1:1"
     },
     {
