@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-22 12:30 UTC",
+  "generated": "2026-12-22 12:42 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -116,6 +116,18 @@
       "rasio": "9:16"
     },
     {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img01-ai-saldo-bku-rekening-koran.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "58a403bd8d20",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-ai-saldo-bku-rekening-koran.jpg",
+      "width": 1024,
+      "height": 1024,
+      "rasio": "1:1"
+    },
+    {
       "path": "assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg",
       "produk": "kit-laporan-keuangan-sppg",
       "folder": "image",
@@ -125,6 +137,18 @@
       "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg",
       "width": 1080,
       "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img01b-ai-tiga-angka-satu-dapur.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.21,
+      "sha256_12": "4a0dab31f0a6",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01b-ai-tiga-angka-satu-dapur.jpg",
+      "width": 1024,
+      "height": 1024,
       "rasio": "1:1"
     },
     {
@@ -138,6 +162,56 @@
       "width": 1080,
       "height": 1080,
       "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/video/vid-a-emo-biar-tenang.mp4",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 2.37,
+      "sha256_12": "938ab90e076e",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-a-emo-biar-tenang.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 43.5,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/video/vid-a-thumb.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "video",
+      "type": "image",
+      "size_mb": 0.08,
+      "sha256_12": "265b23bae520",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-a-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/video/vid-b-loss-bb-ops-insentif.mp4",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 2.03,
+      "sha256_12": "d12c3e56be02",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-b-loss-bb-ops-insentif.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 35.5,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/video/vid-b-thumb.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "video",
+      "type": "image",
+      "size_mb": 0.08,
+      "sha256_12": "5f009e3c5f6d",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-b-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg",
