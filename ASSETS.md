@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-21 17:05 UTC · 111 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-22 05:09 UTC · 113 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -83,6 +83,8 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
+| `cover/v1-pain-musim-tumpuk-thumb.jpg` | image | 9:16 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/cover/v1-pain-musim-tumpuk-thumb.jpg) |
+| `cover/v2-prob-dikembalikan-bappeda-thumb.jpg` | image | 9:16 | - | 0.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/cover/v2-prob-dikembalikan-bappeda-thumb.jpg) |
 | `elements/el01-cek-indikator.png` | image | 960x400 | - | 0.06 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el01-cek-indikator.png) |
 | `elements/el02-renja-cek-sasaran.png` | image | 960x421 | - | 0.06 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el02-renja-cek-sasaran.png) |
 | `elements/el03-cek-program-pagu.png` | image | 960x400 | - | 0.05 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el03-cek-program-pagu.png) |

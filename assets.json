@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-21 17:05 UTC",
+  "generated": "2026-12-22 05:09 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -343,6 +343,30 @@
       "width": 1080,
       "height": 1920,
       "duration_s": 54.3,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-renja-2028/cover/v1-pain-musim-tumpuk-thumb.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.22,
+      "sha256_12": "f32097408042",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/cover/v1-pain-musim-tumpuk-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-renja-2028/cover/v2-prob-dikembalikan-bappeda-thumb.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.16,
+      "sha256_12": "daeabb4d0855",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/cover/v2-prob-dikembalikan-bappeda-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
       "rasio": "9:16"
     },
     {
