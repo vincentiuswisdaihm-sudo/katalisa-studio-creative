@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-22 08:00 UTC",
+  "generated": "2026-12-22 12:30 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -114,6 +114,30 @@
       "height": 1920,
       "duration_s": 30.0,
       "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.15,
+      "sha256_12": "80b06915def4",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img02-pv-isi-10-file.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.14,
+      "sha256_12": "303e867e5930",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img02-pv-isi-10-file.jpg",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
     },
     {
       "path": "assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg",

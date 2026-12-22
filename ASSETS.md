@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-22 08:00 UTC · 115 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-22 12:30 UTC · 117 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -43,6 +43,13 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 ✅ Nota UKPBJ & Paket Bukti Audit APIP
 ✅ Rencana Kerja 30 Hari Persiapan Paket
 20 Word + 3 Excel, siap edit, mengacu PerLKPP 3/2026. | Kit HPS PPK · Siap Paket TA 2027 | 20 Word + 3 Excel, siap edit | draft di Meta (LAB_02) |
+
+## kit-laporan-keuangan-sppg
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `image/img01-contr-tiga-angka.jpg` | image | 1:1 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg) |
+| `image/img02-pv-isi-10-file.jpg` | image | 1:1 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img02-pv-isi-10-file.jpg) |
 
 ## kit-lkjip-opd
 
