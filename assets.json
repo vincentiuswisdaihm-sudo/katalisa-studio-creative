@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-17 02:55 UTC",
+  "generated": "2026-12-22 12:42 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -113,6 +113,116 @@
       "width": 1080,
       "height": 1920,
       "duration_s": 30.0,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img01-ai-saldo-bku-rekening-koran.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "58a403bd8d20",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-ai-saldo-bku-rekening-koran.jpg",
+      "width": 1024,
+      "height": 1024,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.15,
+      "sha256_12": "80b06915def4",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img01b-ai-tiga-angka-satu-dapur.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.21,
+      "sha256_12": "4a0dab31f0a6",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01b-ai-tiga-angka-satu-dapur.jpg",
+      "width": 1024,
+      "height": 1024,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/image/img02-pv-isi-10-file.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.14,
+      "sha256_12": "303e867e5930",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img02-pv-isi-10-file.jpg",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/video/vid-a-emo-biar-tenang.mp4",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 2.37,
+      "sha256_12": "938ab90e076e",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-a-emo-biar-tenang.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 43.5,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/video/vid-a-thumb.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "video",
+      "type": "image",
+      "size_mb": 0.08,
+      "sha256_12": "265b23bae520",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-a-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/video/vid-b-loss-bb-ops-insentif.mp4",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 2.03,
+      "sha256_12": "d12c3e56be02",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-b-loss-bb-ops-insentif.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 35.5,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-laporan-keuangan-sppg/video/vid-b-thumb.jpg",
+      "produk": "kit-laporan-keuangan-sppg",
+      "folder": "video",
+      "type": "image",
+      "size_mb": 0.08,
+      "sha256_12": "5f009e3c5f6d",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-b-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg",
+      "produk": "kit-lkjip-opd",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.17,
+      "sha256_12": "c82ec8f89f95",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg",
+      "width": 1080,
+      "height": 1920,
       "rasio": "9:16"
     },
     {
@@ -321,6 +431,19 @@
       "rasio": "9:16"
     },
     {
+      "path": "assets/kit-lkjip-opd/video/v05-office-drama-ditanya-pimpinan.mp4",
+      "produk": "kit-lkjip-opd",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 9.32,
+      "sha256_12": "7beea319fc6e",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v05-office-drama-ditanya-pimpinan.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 49.7,
+      "rasio": "9:16"
+    },
+    {
       "path": "assets/kit-pph21-des2026/cover/v06-bonus-minus-cover.png",
       "produk": "kit-pph21-des2026",
       "folder": "cover",
@@ -344,6 +467,223 @@
       "height": 1920,
       "duration_s": 54.3,
       "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-renja-2028/cover/v1-pain-musim-tumpuk-thumb.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.22,
+      "sha256_12": "f32097408042",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/cover/v1-pain-musim-tumpuk-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-renja-2028/cover/v2-prob-dikembalikan-bappeda-thumb.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.16,
+      "sha256_12": "daeabb4d0855",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/cover/v2-prob-dikembalikan-bappeda-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/el01-cek-indikator.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.06,
+      "sha256_12": "f46b021e5f1b",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el01-cek-indikator.png",
+      "width": 960,
+      "height": 400,
+      "rasio": "960x400"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/el02-renja-cek-sasaran.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.06,
+      "sha256_12": "5341312ce2ad",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el02-renja-cek-sasaran.png",
+      "width": 960,
+      "height": 421,
+      "rasio": "960x421"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/el03-cek-program-pagu.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.05,
+      "sha256_12": "41c07d42be0d",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el03-cek-program-pagu.png",
+      "width": 960,
+      "height": 400,
+      "rasio": "960x400"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/el04-ringkasan-3-temuan.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.04,
+      "sha256_12": "e4f749376e9b",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el04-ringkasan-3-temuan.png",
+      "width": 960,
+      "height": 400,
+      "rasio": "960x400"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/el05-ringkasan-0-temuan.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.04,
+      "sha256_12": "56b9b3c40703",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el05-ringkasan-0-temuan.png",
+      "width": 960,
+      "height": 400,
+      "rasio": "960x400"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/el06-d01-template-renja-hal1.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.2,
+      "sha256_12": "009ecbfc0983",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el06-d01-template-renja-hal1.png",
+      "width": 935,
+      "height": 1210,
+      "rasio": "935x1210"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/el07-d01-template-renja-hal2.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.17,
+      "sha256_12": "fb69b857cd13",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el07-d01-template-renja-hal2.png",
+      "width": 935,
+      "height": 1210,
+      "rasio": "935x1210"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/el08-d02-checklist-sipd.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.2,
+      "sha256_12": "979ab478c503",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el08-d02-checklist-sipd.png",
+      "width": 910,
+      "height": 1287,
+      "rasio": "910x1287"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/img-mockup.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.57,
+      "sha256_12": "618eb17412e6",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/img-mockup.png",
+      "width": 1075,
+      "height": 716,
+      "rasio": "1075x716"
+    },
+    {
+      "path": "assets/kit-renja-2028/elements/logo.png",
+      "produk": "kit-renja-2028",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.03,
+      "sha256_12": "940549985338",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/logo.png",
+      "width": 272,
+      "height": 300,
+      "rasio": "272x300"
+    },
+    {
+      "path": "assets/kit-renja-2028/image/i01-sol-before-after-excel.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "04a0a458fdf1",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i01-sol-before-after-excel.jpg",
+      "width": 1080,
+      "height": 1350,
+      "rasio": "4:5"
+    },
+    {
+      "path": "assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.27,
+      "sha256_12": "5e104ef91139",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg",
+      "width": 1080,
+      "height": 1350,
+      "rasio": "4:5"
+    },
+    {
+      "path": "assets/kit-renja-2028/image/i1-sol-ai-daekan.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.28,
+      "sha256_12": "11d1889a6465",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i1-sol-ai-daekan.jpg",
+      "width": 1024,
+      "height": 1024,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-renja-2028/image/i2-prod-ai-daekan.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "544313bd0253",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i2-prod-ai-daekan.jpg",
+      "width": 1024,
+      "height": 1024,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-renja-2028/video/kit-renja-demo-bgm.mp4",
+      "produk": "kit-renja-2028",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 18.64,
+      "sha256_12": "68b228c304f3",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/video/kit-renja-demo-bgm.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 40.1,
+      "rasio": "16:9"
+    },
+    {
+      "path": "assets/kit-renja-2028/video/kit-renja-demo-poster.jpg",
+      "produk": "kit-renja-2028",
+      "folder": "video",
+      "type": "image",
+      "size_mb": 0.26,
+      "sha256_12": "d5684db0b07d",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/video/kit-renja-demo-poster.jpg",
+      "width": 1920,
+      "height": 1080,
+      "rasio": "16:9"
     },
     {
       "path": "assets/kit-rup-2027/elements/el01-folder-9-folder-32-file.png",
@@ -1136,6 +1476,19 @@
       "width": 2000,
       "height": 1250,
       "rasio": "2000x1250"
+    },
+    {
+      "path": "assets/kit-usul-mutasi-pns/video/c8-katanya-wajib-ordal-1080x1920.mp4",
+      "produk": "kit-usul-mutasi-pns",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 25.32,
+      "sha256_12": "ca67d4d92ddb",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/video/c8-katanya-wajib-ordal-1080x1920.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 28.7,
+      "rasio": "9:16"
     }
   ],
   "copy": [
@@ -1233,6 +1586,46 @@
       "tanggal": "2026-12-08",
       "path": "assets/kit-pph21-des2026/copy/v06-bonus-minus-stickman-gelap.json",
       "produk_slug": "kit-pph21-des2026"
+    },
+    {
+      "kode": "I1",
+      "nama_ad": "I1 - SOL - Before After Excel",
+      "produk": "Kit Renja 2028 Selaras Renstra",
+      "awareness": "Solution-aware",
+      "primary_text": "Tim perencana OPD: isi Renstra dan Renja 2028 di Excel ini, yang tidak sejalan langsung ditandai PERIKSA.\n\nYang ditandai:\n✅ Target Renja 2028 beda dari target Renstra\n✅ Kegiatan tanpa program induk di Renstra\n✅ Pagu program melebihi pagu Renstra\n✅ Ringkasan jumlah temuan\n\nPlus template Renja 6 bab dan checklist sebelum input SIPD.",
+      "headline": "Excel Cek Keselarasan Renstra-Renja",
+      "description": "Lihat cara kerjanya dulu",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-renja-2028-selaras-renstra",
+      "aset": [
+        "image/i01-sol-before-after-excel.jpg"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft, disetujui Cen 21 Des (kartu)",
+      "tanggal": "2026-12-21",
+      "image_file": "image/i1-sol-ai-daekan.jpg",
+      "path": "assets/kit-renja-2028/copy/i01-sol-before-after-excel.json",
+      "produk_slug": "kit-renja-2028"
+    },
+    {
+      "kode": "I2",
+      "nama_ad": "I2 - PROD - Grid Isi Kit",
+      "produk": "Kit Renja 2028 Selaras Renstra",
+      "awareness": "Product-aware",
+      "primary_text": "Kit Renja 2028 Selaras Renstra untuk Kasubbag Perencanaan OPD: 9 file siap edit, Word, Excel, dan panduan PDF.\n\n✅ Excel cek keselarasan Renstra-Renja 2028\n✅ Template Renja OPD 6 bab\n✅ Checklist rancangan awal sebelum input SIPD\n✅ Checklist evaluasi Bappeda\n🎁 Bonus: template Renstra per bab + Excel evaluasi Renja triwulan (E.81/E.55)",
+      "headline": "Kit Renja 2028 Mengacu Permendagri 86",
+      "description": "6 Word + 2 Excel + panduan PDF",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-renja-2028-selaras-renstra",
+      "aset": [
+        "image/i02-prod-grid-isi-kit.jpg"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft, disetujui Cen 21 Des (kartu)",
+      "tanggal": "2026-12-21",
+      "image_file": "image/i2-prod-ai-daekan.jpg",
+      "path": "assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json",
+      "produk_slug": "kit-renja-2028"
     }
   ]
 }

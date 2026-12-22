@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-17 02:55 UTC · 94 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-22 12:42 UTC · 123 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -44,10 +44,24 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 ✅ Rencana Kerja 30 Hari Persiapan Paket
 20 Word + 3 Excel, siap edit, mengacu PerLKPP 3/2026. | Kit HPS PPK · Siap Paket TA 2027 | 20 Word + 3 Excel, siap edit | draft di Meta (LAB_02) |
 
+## kit-laporan-keuangan-sppg
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `image/img01-ai-saldo-bku-rekening-koran.jpg` | image | 1:1 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-ai-saldo-bku-rekening-koran.jpg) |
+| `image/img01-contr-tiga-angka.jpg` | image | 1:1 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01-contr-tiga-angka.jpg) |
+| `image/img01b-ai-tiga-angka-satu-dapur.jpg` | image | 1:1 | - | 0.21 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img01b-ai-tiga-angka-satu-dapur.jpg) |
+| `image/img02-pv-isi-10-file.jpg` | image | 1:1 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/image/img02-pv-isi-10-file.jpg) |
+| `video/vid-a-emo-biar-tenang.mp4` | video | 9:16 | 43.5 dtk | 2.37 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-a-emo-biar-tenang.mp4) |
+| `video/vid-a-thumb.jpg` | image | 9:16 | - | 0.08 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-a-thumb.jpg) |
+| `video/vid-b-loss-bb-ops-insentif.mp4` | video | 9:16 | 35.5 dtk | 2.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-b-loss-bb-ops-insentif.mp4) |
+| `video/vid-b-thumb.jpg` | image | 9:16 | - | 0.08 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-laporan-keuangan-sppg/video/vid-b-thumb.jpg) |
+
 ## kit-lkjip-opd
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
+| `cover/v05-office-drama-ditanya-pimpinan.jpg` | image | 9:16 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg) |
 | `elements/el01-e01-kalkulator-iku-fokus.png` | image | 1020x399 | - | 0.13 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el01-e01-kalkulator-iku-fokus.png) |
 | `elements/el02-e01-rekap-target-realisasi.png` | image | 1020x325 | - | 0.12 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el02-e01-rekap-target-realisasi.png) |
 | `elements/el03-e01-ringkasan-hasil.png` | image | 1020x219 | - | 0.07 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el03-e01-ringkasan-hasil.png) |
@@ -65,6 +79,7 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | `image/preview-bump-gratis-workbook-renja.jpg` | image | 2874x1020 | - | 0.38 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-bump-gratis-workbook-renja.jpg) |
 | `image/preview-kit-lkjip-isi.jpg` | image | 1600x1089 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-kit-lkjip-isi.jpg) |
 | `video/v02-flat-explainer-musim-tumpuk-januari.mp4` | video | 9:16 | 58.5 dtk | 4.73 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v02-flat-explainer-musim-tumpuk-januari.mp4) |
+| `video/v05-office-drama-ditanya-pimpinan.mp4` | video | 9:16 | 49.7 dtk | 9.32 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v05-office-drama-ditanya-pimpinan.mp4) |
 
 ## kit-pph21-des2026
 
@@ -78,6 +93,50 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | Ad | Primary text | Headline | Description | Status |
 |---|---|---|---|---|
 | V06 · bonus bikin minus | HR/payroll, ada karyawan dapat bonus? PPh 21 Desember bisa lebih potong. Kit PPh 21 + BPA1: kertas kerja Excel per karyawan. | Kit PPh 21 Desember & BPA1 Siap Edit | 19 Word + 3 Excel, siap edit | copy revisi 8 Des, belum dicocokkan dengan ad di Meta (LAB_03) |
+
+## kit-renja-2028
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `cover/v1-pain-musim-tumpuk-thumb.jpg` | image | 9:16 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/cover/v1-pain-musim-tumpuk-thumb.jpg) |
+| `cover/v2-prob-dikembalikan-bappeda-thumb.jpg` | image | 9:16 | - | 0.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/cover/v2-prob-dikembalikan-bappeda-thumb.jpg) |
+| `elements/el01-cek-indikator.png` | image | 960x400 | - | 0.06 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el01-cek-indikator.png) |
+| `elements/el02-renja-cek-sasaran.png` | image | 960x421 | - | 0.06 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el02-renja-cek-sasaran.png) |
+| `elements/el03-cek-program-pagu.png` | image | 960x400 | - | 0.05 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el03-cek-program-pagu.png) |
+| `elements/el04-ringkasan-3-temuan.png` | image | 960x400 | - | 0.04 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el04-ringkasan-3-temuan.png) |
+| `elements/el05-ringkasan-0-temuan.png` | image | 960x400 | - | 0.04 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el05-ringkasan-0-temuan.png) |
+| `elements/el06-d01-template-renja-hal1.png` | image | 935x1210 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el06-d01-template-renja-hal1.png) |
+| `elements/el07-d01-template-renja-hal2.png` | image | 935x1210 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el07-d01-template-renja-hal2.png) |
+| `elements/el08-d02-checklist-sipd.png` | image | 910x1287 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/el08-d02-checklist-sipd.png) |
+| `elements/img-mockup.png` | image | 1075x716 | - | 0.57 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/img-mockup.png) |
+| `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/elements/logo.png) |
+| `image/i01-sol-before-after-excel.jpg` | image | 4:5 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i01-sol-before-after-excel.jpg) |
+| `image/i02-prod-grid-isi-kit.jpg` | image | 4:5 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i02-prod-grid-isi-kit.jpg) |
+| `image/i1-sol-ai-daekan.jpg` | image | 1:1 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i1-sol-ai-daekan.jpg) |
+| `image/i2-prod-ai-daekan.jpg` | image | 1:1 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/image/i2-prod-ai-daekan.jpg) |
+| `video/kit-renja-demo-bgm.mp4` | video | 16:9 | 40.1 dtk | 18.64 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/video/kit-renja-demo-bgm.mp4) |
+| `video/kit-renja-demo-poster.jpg` | image | 16:9 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-renja-2028/video/kit-renja-demo-poster.jpg) |
+
+### Copy Meta
+
+| Ad | Primary text | Headline | Description | Status |
+|---|---|---|---|---|
+| I1 - SOL - Before After Excel | Tim perencana OPD: isi Renstra dan Renja 2028 di Excel ini, yang tidak sejalan langsung ditandai PERIKSA.
+
+Yang ditandai:
+✅ Target Renja 2028 beda dari target Renstra
+✅ Kegiatan tanpa program induk di Renstra
+✅ Pagu program melebihi pagu Renstra
+✅ Ringkasan jumlah temuan
+
+Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselarasan Renstra-Renja | Lihat cara kerjanya dulu | draft, disetujui Cen 21 Des (kartu) |
+| I2 - PROD - Grid Isi Kit | Kit Renja 2028 Selaras Renstra untuk Kasubbag Perencanaan OPD: 9 file siap edit, Word, Excel, dan panduan PDF.
+
+✅ Excel cek keselarasan Renstra-Renja 2028
+✅ Template Renja OPD 6 bab
+✅ Checklist rancangan awal sebelum input SIPD
+✅ Checklist evaluasi Bappeda
+🎁 Bonus: template Renstra per bab + Excel evaluasi Renja triwulan (E.81/E.55) | Kit Renja 2028 Mengacu Permendagri 86 | 6 Word + 2 Excel + panduan PDF | draft, disetujui Cen 21 Des (kartu) |
 
 ## kit-rup-2027
 
@@ -159,9 +218,12 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | `image/mockup-produk-kit-usul-mutasi-pns-ai.jpg` | image | 1075x716 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/mockup-produk-kit-usul-mutasi-pns-ai.jpg) |
 | `image/visual-real-bump-kalkulator-biaya-mutasi.jpg` | image | 2000x1250 | - | 0.26 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/visual-real-bump-kalkulator-biaya-mutasi.jpg) |
 | `image/visual-real-isi-kit-excel-folder-word.jpg` | image | 2000x1250 | - | 0.4 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/image/visual-real-isi-kit-excel-folder-word.jpg) |
+| `video/c8-katanya-wajib-ordal-1080x1920.mp4` | video | 9:16 | 28.7 dtk | 25.32 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-usul-mutasi-pns/video/c8-katanya-wajib-ordal-1080x1920.mp4) |
 
 ## ⚠️ Perlu dibereskan
 
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v9-se-lkpp-6-2026-persiapan-2027.json: primary_text 422 karakter (batas 125)
+- assets/kit-renja-2028/copy/i01-sol-before-after-excel.json: primary_text 332 karakter (batas 125)
+- assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json: primary_text 334 karakter (batas 125)
