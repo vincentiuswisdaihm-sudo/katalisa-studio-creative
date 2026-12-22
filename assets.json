@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-22 05:09 UTC",
+  "generated": "2026-12-22 08:00 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -113,6 +113,18 @@
       "width": 1080,
       "height": 1920,
       "duration_s": 30.0,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg",
+      "produk": "kit-lkjip-opd",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.17,
+      "sha256_12": "c82ec8f89f95",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg",
+      "width": 1080,
+      "height": 1920,
       "rasio": "9:16"
     },
     {
@@ -318,6 +330,19 @@
       "width": 1080,
       "height": 1920,
       "duration_s": 58.5,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/video/v05-office-drama-ditanya-pimpinan.mp4",
+      "produk": "kit-lkjip-opd",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 9.32,
+      "sha256_12": "7beea319fc6e",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v05-office-drama-ditanya-pimpinan.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 49.7,
       "rasio": "9:16"
     },
     {
