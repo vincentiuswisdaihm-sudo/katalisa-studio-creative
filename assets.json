@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-22 15:57 UTC",
+  "generated": "2026-12-23 08:07 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -226,6 +226,18 @@
       "rasio": "9:16"
     },
     {
+      "path": "assets/kit-lkjip-opd/cover/r01-ugc-januari-fullbook.jpg",
+      "produk": "kit-lkjip-opd",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.25,
+      "sha256_12": "f7172626e8f9",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/cover/r01-ugc-januari-fullbook.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
       "path": "assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg",
       "produk": "kit-lkjip-opd",
       "folder": "cover",
@@ -428,6 +440,19 @@
       "width": 1600,
       "height": 1089,
       "rasio": "1600x1089"
+    },
+    {
+      "path": "assets/kit-lkjip-opd/video/r01-ugc-januari-fullbook.mp4",
+      "produk": "kit-lkjip-opd",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 19.2,
+      "sha256_12": "bf9f3f9cc5d1",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/r01-ugc-januari-fullbook.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 30.0,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-lkjip-opd/video/v02-flat-explainer-musim-tumpuk-januari.mp4",

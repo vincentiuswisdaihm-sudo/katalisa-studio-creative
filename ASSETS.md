@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-22 15:57 UTC · 124 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-23 08:07 UTC · 126 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -62,6 +62,7 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
+| `cover/r01-ugc-januari-fullbook.jpg` | image | 9:16 | - | 0.25 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/cover/r01-ugc-januari-fullbook.jpg) |
 | `cover/v05-office-drama-ditanya-pimpinan.jpg` | image | 9:16 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/cover/v05-office-drama-ditanya-pimpinan.jpg) |
 | `elements/el01-e01-kalkulator-iku-fokus.png` | image | 1020x399 | - | 0.13 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el01-e01-kalkulator-iku-fokus.png) |
 | `elements/el02-e01-rekap-target-realisasi.png` | image | 1020x325 | - | 0.12 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/elements/el02-e01-rekap-target-realisasi.png) |
@@ -79,6 +80,7 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | `image/preview-bump-efisiensi-lkjip.jpg` | image | 1600x1203 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-bump-efisiensi-lkjip.jpg) |
 | `image/preview-bump-gratis-workbook-renja.jpg` | image | 2874x1020 | - | 0.38 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-bump-gratis-workbook-renja.jpg) |
 | `image/preview-kit-lkjip-isi.jpg` | image | 1600x1089 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/image/preview-kit-lkjip-isi.jpg) |
+| `video/r01-ugc-januari-fullbook.mp4` | video | 9:16 | 30.0 dtk | 19.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/r01-ugc-januari-fullbook.mp4) |
 | `video/v02-flat-explainer-musim-tumpuk-januari.mp4` | video | 9:16 | 58.5 dtk | 4.73 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v02-flat-explainer-musim-tumpuk-januari.mp4) |
 | `video/v05-office-drama-ditanya-pimpinan.mp4` | video | 9:16 | 49.7 dtk | 9.32 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v05-office-drama-ditanya-pimpinan.mp4) |
 
