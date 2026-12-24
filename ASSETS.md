@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-24 17:49 UTC · 142 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-24 18:16 UTC · 142 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -185,7 +185,7 @@ Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselara
 | `elements/img-mockup.png` | image | 16:9 | - | 0.29 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/img-mockup.png) |
 | `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/logo.png) |
 | `elements/ref-isi-kit-9-file.png` | image | 4:5 | - | 0.31 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/ref-isi-kit-9-file.png) |
-| `image/i2-solution-hookA.png` | image | 1:1 | - | 0.98 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookA.png) |
+| `image/i2-solution-hookA.png` | image | 1:1 | - | 0.99 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookA.png) |
 | `image/i2-solution-hookB.png` | image | 1:1 | - | 0.99 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookB.png) |
 
 ## kit-swakelola-ppk

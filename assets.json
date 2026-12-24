@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-24 17:49 UTC",
+  "generated": "2026-12-24 18:16 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -1147,8 +1147,8 @@
       "produk": "kit-skp-laporan-penyuluh-2027",
       "folder": "image",
       "type": "image",
-      "size_mb": 0.98,
-      "sha256_12": "6920b6013f9c",
+      "size_mb": 0.99,
+      "sha256_12": "b99c17e35470",
       "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookA.png",
       "width": 1080,
       "height": 1080,
@@ -1160,7 +1160,7 @@
       "folder": "image",
       "type": "image",
       "size_mb": 0.99,
-      "sha256_12": "769f21e1fc8d",
+      "sha256_12": "eda0fa6c4e8c",
       "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookB.png",
       "width": 1080,
       "height": 1080,
