@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-23 08:07 UTC · 126 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-24 17:49 UTC · 142 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -167,6 +167,27 @@ Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselara
 | `image/visual-real-bump-kurva-s.jpg` | image | 2000x1250 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/image/visual-real-bump-kurva-s.jpg) |
 | `image/visual-real-e02-jadwal-kendali-31-des.jpg` | image | 2000x1250 | - | 0.3 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-rup-2027/image/visual-real-e02-jadwal-kendali-31-des.jpg) |
 
+## kit-skp-laporan-penyuluh-2027
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `elements/el01-buku-laporan-bukti-belum-ada.png` | image | 2000x891 | - | 0.41 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el01-buku-laporan-bukti-belum-ada.png) |
+| `elements/el02-buku-laporan-bukti-terisi.png` | image | 2000x891 | - | 0.42 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el02-buku-laporan-bukti-terisi.png) |
+| `elements/el03-papan-bukti-kurang-1.png` | image | 1915x1302 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el03-papan-bukti-kurang-1.png) |
+| `elements/el04-papan-bukti-lengkap.png` | image | 1915x1302 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el04-papan-bukti-lengkap.png) |
+| `elements/el05-cetak-laporan-tugas.png` | image | 2000x1234 | - | 0.32 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el05-cetak-laporan-tugas.png) |
+| `elements/el06-cetak-laporan-diseminasi.png` | image | 1967x2160 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el06-cetak-laporan-diseminasi.png) |
+| `elements/el07-rekap-triwulan.png` | image | 2000x992 | - | 0.48 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el07-rekap-triwulan.png) |
+| `elements/el08-contoh-skp-2027.png` | image | 1797x780 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el08-contoh-skp-2027.png) |
+| `elements/el09-daftar-hadir.png` | image | 4:5 | - | 0.08 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el09-daftar-hadir.png) |
+| `elements/el10-lembar-foto.png` | image | 1:1 | - | 0.09 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el10-lembar-foto.png) |
+| `elements/el11-format-laporan-jenjang.png` | image | 1132x1253 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el11-format-laporan-jenjang.png) |
+| `elements/img-mockup.png` | image | 16:9 | - | 0.29 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/img-mockup.png) |
+| `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/logo.png) |
+| `elements/ref-isi-kit-9-file.png` | image | 4:5 | - | 0.31 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/ref-isi-kit-9-file.png) |
+| `image/i2-solution-hookA.png` | image | 1:1 | - | 0.98 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookA.png) |
+| `image/i2-solution-hookB.png` | image | 1:1 | - | 0.99 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookB.png) |
+
 ## kit-swakelola-ppk
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
@@ -225,6 +246,8 @@ Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselara
 
 ## ⚠️ Perlu dibereskan
 
+- assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookA.png: nama file pakai huruf kecil & tanda '-' (tanpa spasi)
+- assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookB.png: nama file pakai huruf kecil & tanda '-' (tanpa spasi)
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v9-se-lkpp-6-2026-persiapan-2027.json: primary_text 422 karakter (batas 125)
