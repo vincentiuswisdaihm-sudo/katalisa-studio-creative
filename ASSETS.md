@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-24 18:16 UTC · 142 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-26 02:17 UTC · 144 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -171,6 +171,8 @@ Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselara
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
+| `cover/v1-pain-siang-sawah-malam-laporan-thumb.jpg` | image | 9:16 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/cover/v1-pain-siang-sawah-malam-laporan-thumb.jpg) |
+| `cover/v2-loss-bukti-kurang-satu-thumb.jpg` | image | 9:16 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/cover/v2-loss-bukti-kurang-satu-thumb.jpg) |
 | `elements/el01-buku-laporan-bukti-belum-ada.png` | image | 2000x891 | - | 0.41 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el01-buku-laporan-bukti-belum-ada.png) |
 | `elements/el02-buku-laporan-bukti-terisi.png` | image | 2000x891 | - | 0.42 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el02-buku-laporan-bukti-terisi.png) |
 | `elements/el03-papan-bukti-kurang-1.png` | image | 1915x1302 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el03-papan-bukti-kurang-1.png) |

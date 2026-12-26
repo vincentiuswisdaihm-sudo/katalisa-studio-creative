@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-24 18:16 UTC",
+  "generated": "2026-12-26 02:17 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -973,6 +973,30 @@
       "width": 2000,
       "height": 1250,
       "rasio": "2000x1250"
+    },
+    {
+      "path": "assets/kit-skp-laporan-penyuluh-2027/cover/v1-pain-siang-sawah-malam-laporan-thumb.jpg",
+      "produk": "kit-skp-laporan-penyuluh-2027",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.19,
+      "sha256_12": "6b1bad527663",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/cover/v1-pain-siang-sawah-malam-laporan-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-skp-laporan-penyuluh-2027/cover/v2-loss-bukti-kurang-satu-thumb.jpg",
+      "produk": "kit-skp-laporan-penyuluh-2027",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.19,
+      "sha256_12": "2d8917943d89",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/cover/v2-loss-bukti-kurang-satu-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-skp-laporan-penyuluh-2027/elements/el01-buku-laporan-bukti-belum-ada.png",
