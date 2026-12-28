@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-28 13:13 UTC · 148 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-28 13:44 UTC · 154 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -14,6 +14,12 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
+| `cover/v1-pain-satu-meja-menjelaskan-thumb.jpg` | image | 9:16 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/cover/v1-pain-satu-meja-menjelaskan-thumb.jpg) |
+| `cover/v2-cur-jurnal-cocok-neraca-selisih-thumb.jpg` | image | 9:16 | - | 0.21 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/cover/v2-cur-jurnal-cocok-neraca-selisih-thumb.jpg) |
+| `image/i1-contr-calk-ketik-sendiri-hookA.png` | image | 1:1 | - | 1.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/image/i1-contr-calk-ketik-sendiri-hookA.png) |
+| `image/i1-contr-calk-ketik-sendiri-hookB.png` | image | 1:1 | - | 1.01 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/image/i1-contr-calk-ketik-sendiri-hookB.png) |
+| `image/i2-sol-selisih-tanpa-penjelasan-hookA.png` | image | 1:1 | - | 0.95 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/image/i2-sol-selisih-tanpa-penjelasan-hookA.png) |
+| `image/i2-sol-selisih-tanpa-penjelasan-hookB.png` | image | 1:1 | - | 0.95 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/image/i2-sol-selisih-tanpa-penjelasan-hookB.png) |
 | `video/v1-pain-satu-meja-menjelaskan.mp4` | video | 9:16 | 49.9 dtk | 17.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/video/v1-pain-satu-meja-menjelaskan.mp4) |
 | `video/v2-cur-jurnal-cocok-neraca-selisih.mp4` | video | 9:16 | 48.4 dtk | 7.32 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/video/v2-cur-jurnal-cocok-neraca-selisih.mp4) |
 
@@ -270,11 +276,15 @@ Bukan cuma foto di HP. Lihat contoh isinya di link. | Kerja PPL Bukan Cuma Foto 
 
 ## ⚠️ Perlu dibereskan
 
+- assets/kit-calk-rekonsiliasi-skpd-2026/image/i1-contr-calk-ketik-sendiri-hookA.png: nama file pakai huruf kecil & tanda '-' (tanpa spasi)
+- assets/kit-calk-rekonsiliasi-skpd-2026/image/i1-contr-calk-ketik-sendiri-hookB.png: nama file pakai huruf kecil & tanda '-' (tanpa spasi)
+- assets/kit-calk-rekonsiliasi-skpd-2026/image/i2-sol-selisih-tanpa-penjelasan-hookA.png: nama file pakai huruf kecil & tanda '-' (tanpa spasi)
+- assets/kit-calk-rekonsiliasi-skpd-2026/image/i2-sol-selisih-tanpa-penjelasan-hookB.png: nama file pakai huruf kecil & tanda '-' (tanpa spasi)
 - assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookA.png: nama file pakai huruf kecil & tanda '-' (tanpa spasi)
 - assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookB.png: nama file pakai huruf kecil & tanda '-' (tanpa spasi)
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v9-se-lkpp-6-2026-persiapan-2027.json: primary_text 422 karakter (batas 125)
-- assets/kit-skp-laporan-penyuluh-2027/copy/v3-pain-bukan-cuma-datang-foto-pulang.json: primary_text 330 karakter (batas 125)
 - assets/kit-renja-2028/copy/i01-sol-before-after-excel.json: primary_text 332 karakter (batas 125)
 - assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json: primary_text 334 karakter (batas 125)
+- assets/kit-skp-laporan-penyuluh-2027/copy/v3-pain-bukan-cuma-datang-foto-pulang.json: primary_text 330 karakter (batas 125)

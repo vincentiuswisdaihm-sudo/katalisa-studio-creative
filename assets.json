@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-28 13:13 UTC",
+  "generated": "2026-12-28 13:44 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -13,6 +13,78 @@
       "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/_brand/logo/katalisa-symbol.png",
       "width": 1254,
       "height": 1254,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-calk-rekonsiliasi-skpd-2026/cover/v1-pain-satu-meja-menjelaskan-thumb.jpg",
+      "produk": "kit-calk-rekonsiliasi-skpd-2026",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.19,
+      "sha256_12": "9e7e72f39ebe",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/cover/v1-pain-satu-meja-menjelaskan-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-calk-rekonsiliasi-skpd-2026/cover/v2-cur-jurnal-cocok-neraca-selisih-thumb.jpg",
+      "produk": "kit-calk-rekonsiliasi-skpd-2026",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.21,
+      "sha256_12": "c18371c6830d",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/cover/v2-cur-jurnal-cocok-neraca-selisih-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-calk-rekonsiliasi-skpd-2026/image/i1-contr-calk-ketik-sendiri-hookA.png",
+      "produk": "kit-calk-rekonsiliasi-skpd-2026",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 1.19,
+      "sha256_12": "a65f6d842ae4",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/image/i1-contr-calk-ketik-sendiri-hookA.png",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-calk-rekonsiliasi-skpd-2026/image/i1-contr-calk-ketik-sendiri-hookB.png",
+      "produk": "kit-calk-rekonsiliasi-skpd-2026",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 1.01,
+      "sha256_12": "8ac3961c27bc",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/image/i1-contr-calk-ketik-sendiri-hookB.png",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-calk-rekonsiliasi-skpd-2026/image/i2-sol-selisih-tanpa-penjelasan-hookA.png",
+      "produk": "kit-calk-rekonsiliasi-skpd-2026",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.95,
+      "sha256_12": "d2b04b189009",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/image/i2-sol-selisih-tanpa-penjelasan-hookA.png",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-calk-rekonsiliasi-skpd-2026/image/i2-sol-selisih-tanpa-penjelasan-hookB.png",
+      "produk": "kit-calk-rekonsiliasi-skpd-2026",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.95,
+      "sha256_12": "54aa0601f635",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/image/i2-sol-selisih-tanpa-penjelasan-hookB.png",
+      "width": 1080,
+      "height": 1080,
       "rasio": "1:1"
     },
     {
