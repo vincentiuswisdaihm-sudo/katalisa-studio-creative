@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-26 02:17 UTC · 144 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-28 11:43 UTC · 146 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -173,6 +173,7 @@ Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselara
 |---|---|---|---|---|---|
 | `cover/v1-pain-siang-sawah-malam-laporan-thumb.jpg` | image | 9:16 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/cover/v1-pain-siang-sawah-malam-laporan-thumb.jpg) |
 | `cover/v2-loss-bukti-kurang-satu-thumb.jpg` | image | 9:16 | - | 0.19 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/cover/v2-loss-bukti-kurang-satu-thumb.jpg) |
+| `cover/v3-pain-bukan-cuma-datang-foto-pulang-thumb.jpg` | image | 9:16 | - | 0.52 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/cover/v3-pain-bukan-cuma-datang-foto-pulang-thumb.jpg) |
 | `elements/el01-buku-laporan-bukti-belum-ada.png` | image | 2000x891 | - | 0.41 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el01-buku-laporan-bukti-belum-ada.png) |
 | `elements/el02-buku-laporan-bukti-terisi.png` | image | 2000x891 | - | 0.42 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el02-buku-laporan-bukti-terisi.png) |
 | `elements/el03-papan-bukti-kurang-1.png` | image | 1915x1302 | - | 0.22 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/el03-papan-bukti-kurang-1.png) |
@@ -189,6 +190,20 @@ Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselara
 | `elements/ref-isi-kit-9-file.png` | image | 4:5 | - | 0.31 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/elements/ref-isi-kit-9-file.png) |
 | `image/i2-solution-hookA.png` | image | 1:1 | - | 0.99 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookA.png) |
 | `image/i2-solution-hookB.png` | image | 1:1 | - | 0.99 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/image/i2-solution-hookB.png) |
+| `video/v3-pain-bukan-cuma-datang-foto-pulang.mp4` | video | 9:16 | 21.9 dtk | 27.88 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/video/v3-pain-bukan-cuma-datang-foto-pulang.mp4) |
+
+### Copy Meta
+
+| Ad | Primary text | Headline | Description | Status |
+|---|---|---|---|---|
+| V3 - PAIN - Bukan Cuma Datang Foto Pulang | Katanya PPL cuma datang, foto, lalu pulang. Kerja seharian di lapangan, kelihatannya di mana?
+
+Dengan Buku Laporan Penyuluh 2027, setiap kunjungan punya catatan:
+✅ Tanggal, desa, dan uraian kegiatan
+✅ Nama file bukti di baris yang sama
+✅ Rekap target dan realisasi per triwulan
+
+Bukan cuma foto di HP. Lihat contoh isinya di link. | Kerja PPL Bukan Cuma Foto | Kegiatan tercatat rapi | draft |
 
 ## kit-swakelola-ppk
 
@@ -253,5 +268,6 @@ Plus template Renja 6 bab dan checklist sebelum input SIPD. | Excel Cek Keselara
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v9-se-lkpp-6-2026-persiapan-2027.json: primary_text 422 karakter (batas 125)
+- assets/kit-skp-laporan-penyuluh-2027/copy/v3-pain-bukan-cuma-datang-foto-pulang.json: primary_text 330 karakter (batas 125)
 - assets/kit-renja-2028/copy/i01-sol-before-after-excel.json: primary_text 332 karakter (batas 125)
 - assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json: primary_text 334 karakter (batas 125)

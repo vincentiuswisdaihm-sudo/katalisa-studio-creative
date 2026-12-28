@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-26 02:17 UTC",
+  "generated": "2026-12-28 11:43 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -999,6 +999,18 @@
       "rasio": "9:16"
     },
     {
+      "path": "assets/kit-skp-laporan-penyuluh-2027/cover/v3-pain-bukan-cuma-datang-foto-pulang-thumb.jpg",
+      "produk": "kit-skp-laporan-penyuluh-2027",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.52,
+      "sha256_12": "adc5d89c0fe0",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/cover/v3-pain-bukan-cuma-datang-foto-pulang-thumb.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
       "path": "assets/kit-skp-laporan-penyuluh-2027/elements/el01-buku-laporan-bukti-belum-ada.png",
       "produk": "kit-skp-laporan-penyuluh-2027",
       "folder": "elements",
@@ -1189,6 +1201,19 @@
       "width": 1080,
       "height": 1080,
       "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-skp-laporan-penyuluh-2027/video/v3-pain-bukan-cuma-datang-foto-pulang.mp4",
+      "produk": "kit-skp-laporan-penyuluh-2027",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 27.88,
+      "sha256_12": "3c95f642b160",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-skp-laporan-penyuluh-2027/video/v3-pain-bukan-cuma-datang-foto-pulang.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 21.9,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-swakelola-ppk/elements/el01-isi-kit-6-folder-22-file.png",
@@ -1879,6 +1904,25 @@
       "image_file": "image/i2-prod-ai-daekan.jpg",
       "path": "assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json",
       "produk_slug": "kit-renja-2028"
+    },
+    {
+      "kode": "V3",
+      "nama_ad": "V3 - PAIN - Bukan Cuma Datang Foto Pulang",
+      "produk": "Kit SKP & Laporan Penyuluh Pertanian 2027",
+      "primary_text": "Katanya PPL cuma datang, foto, lalu pulang. Kerja seharian di lapangan, kelihatannya di mana?\n\nDengan Buku Laporan Penyuluh 2027, setiap kunjungan punya catatan:\n✅ Tanggal, desa, dan uraian kegiatan\n✅ Nama file bukti di baris yang sama\n✅ Rekap target dan realisasi per triwulan\n\nBukan cuma foto di HP. Lihat contoh isinya di link.",
+      "headline": "Kerja PPL Bukan Cuma Foto",
+      "description": "Kegiatan tercatat rapi",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-skp-laporan-penyuluh-pertanian-2027",
+      "aset": [
+        "video/v3-pain-bukan-cuma-datang-foto-pulang.mp4",
+        "cover/v3-pain-bukan-cuma-datang-foto-pulang-thumb.jpg"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft",
+      "tanggal": "2026-12-28",
+      "path": "assets/kit-skp-laporan-penyuluh-2027/copy/v3-pain-bukan-cuma-datang-foto-pulang.json",
+      "produk_slug": "kit-skp-laporan-penyuluh-2027"
     }
   ]
 }
