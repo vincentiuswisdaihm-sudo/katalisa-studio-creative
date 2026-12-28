@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-28 11:43 UTC · 146 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-28 13:13 UTC · 148 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -9,6 +9,13 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
 | `logo/katalisa-symbol.png` | image | 1:1 | - | 1.0 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/_brand/logo/katalisa-symbol.png) |
+
+## kit-calk-rekonsiliasi-skpd-2026
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `video/v1-pain-satu-meja-menjelaskan.mp4` | video | 9:16 | 49.9 dtk | 17.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/video/v1-pain-satu-meja-menjelaskan.mp4) |
+| `video/v2-cur-jurnal-cocok-neraca-selisih.mp4` | video | 9:16 | 48.4 dtk | 7.32 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/video/v2-cur-jurnal-cocok-neraca-selisih.mp4) |
 
 ## kit-hps-ppk
 

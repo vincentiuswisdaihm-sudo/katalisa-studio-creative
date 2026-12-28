@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-28 11:43 UTC",
+  "generated": "2026-12-28 13:13 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -14,6 +14,32 @@
       "width": 1254,
       "height": 1254,
       "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-calk-rekonsiliasi-skpd-2026/video/v1-pain-satu-meja-menjelaskan.mp4",
+      "produk": "kit-calk-rekonsiliasi-skpd-2026",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 17.27,
+      "sha256_12": "180ff9bdb700",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/video/v1-pain-satu-meja-menjelaskan.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 49.9,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-calk-rekonsiliasi-skpd-2026/video/v2-cur-jurnal-cocok-neraca-selisih.mp4",
+      "produk": "kit-calk-rekonsiliasi-skpd-2026",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 7.32,
+      "sha256_12": "f9af01524382",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-calk-rekonsiliasi-skpd-2026/video/v2-cur-jurnal-cocok-neraca-selisih.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 48.4,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-hps-ppk/cover/v5-kata-senior-jangan-jadi-ppk-cover.jpg",
