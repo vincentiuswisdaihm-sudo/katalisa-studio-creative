@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-29 12:49 UTC · 167 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-29 14:22 UTC · 173 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -14,6 +14,8 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
+| `cover/v1-sudah-ada-arkas-cover.jpg` | image | 9:16 | - | 0.1 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/cover/v1-sudah-ada-arkas-cover.jpg) |
+| `cover/v2-baru-ditunjuk-bendahara-cover.jpg` | image | 9:16 | - | 0.11 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/cover/v2-baru-ditunjuk-bendahara-cover.jpg) |
 | `elements/el01-langkah-pakai.png` | image | 1270x1851 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el01-langkah-pakai.png) |
 | `elements/el02-input-transaksi.png` | image | 1947x317 | - | 0.1 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el02-input-transaksi.png) |
 | `elements/el03-cetak-perencanaan.png` | image | 1262x1849 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el03-cetak-perencanaan.png) |
@@ -27,6 +29,47 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | `elements/el11-checklist-enam-bukti.png` | image | 1125x1183 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el11-checklist-enam-bukti.png) |
 | `elements/img-mockup.png` | image | 1500x900 | - | 0.59 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/img-mockup.png) |
 | `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/logo.png) |
+| `image/i1-isi-sekali.png` | image | 1:1 | - | 1.11 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/image/i1-isi-sekali.png) |
+| `image/i2-namamu-yang-ditanya.png` | image | 1:1 | - | 0.89 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/image/i2-namamu-yang-ditanya.png) |
+| `video/v1-sudah-ada-arkas.mp4` | video | 9:16 | 59.0 dtk | 4.92 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/video/v1-sudah-ada-arkas.mp4) |
+| `video/v2-baru-ditunjuk-bendahara.mp4` | video | 9:16 | 42.9 dtk | 15.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/video/v2-baru-ditunjuk-bendahara.mp4) |
+
+### Copy Meta
+
+| Ad | Primary text | Headline | Description | Status |
+|---|---|---|---|---|
+| I1 - SOL - Isi Sekali Bukan Ketik Ulang | Bendahara BOS, satu belanja ATK masih diketik ulang di pesanan, berita acara, dan kuitansi?
+
+Kit Belanja Sekolah punya Excel yang diisi sekali per transaksi:
+✅ Data toko, barang, dan harga dipakai di 5 lembar bukti dan kuitansi
+✅ Bukti yang belum ada langsung ditandai
+✅ Contoh terisi SD dan PAUD
+
+Plus 24 dokumen Word siap edit, mengacu Permendikdasmen 15/2026. Lihat contoh isinya di link. | Isi Sekali, Berkas Belanja BOS Tersusun | Excel + 24 Word siap edit | draft di LAB 04, belum dipublish |
+| I2 - LOSS - Namamu yang Ditanya | Kepala sekolah, namamu ada di berkas belanja BOS. Bukti mana yang masih kosong, sudah tahu?
+
+Kit Belanja Sekolah menunjukkan status bukti tiap transaksi:
+✅ Enam kelompok bukti terlihat di satu papan Excel
+✅ Yang belum ada ditandai per transaksi
+✅ SK tim, uraian tugas, dan berita acara siap edit
+
+Laporan BOSP 2026 paling lambat 31 Januari 2027. Cek contoh isinya di link. | Cek Bukti Belanja BOS per Transaksi | Lihat bukti yang belum ada | draft di LAB 04, belum dipublish |
+| V1 - CONTR - Sudah Ada ARKAS | Sudah pakai ARKAS, tapi berkas belanja di toko sekitar masih dibuat dari nol?
+
+Kit Belanja Sekolah membantu berkas belanja di luar SIPLah:
+✅ Lembar pembandingan dan negosiasi
+✅ Surat pesanan dan berita acara serah terima
+✅ Kuitansi lengkap dengan terbilang
+
+ARKAS dan SIPLah tetap dipakai seperti biasa. Lihat isi kitnya di link. | Berkas Belanja BOS di Luar SIPLah | Word dan Excel siap edit | draft di LAB 04, belum dipublish |
+| V2 - PAIN - Baru Ditunjuk Bendahara | Baru ditunjuk jadi bendahara BOS? Belanja kecil dan belanja besar, dokumennya bisa beda.
+
+Kit Belanja Sekolah disusun menurut urutan kerjanya:
+✅ Peta jalan: dokumen apa untuk belanja apa
+✅ Contoh transaksi terisi SD dan PAUD
+✅ Checklist enam kelompok bukti
+
+24 dokumen Word dan Excel siap edit, mengacu Permendikdasmen 15/2026. Lihat contohnya di link. | Panduan Berkas Belanja Bendahara BOS | Ada contoh SD dan PAUD | draft di LAB 04, belum dipublish |
 
 ## kit-calk-rekonsiliasi-skpd-2026
 
@@ -306,3 +349,7 @@ Bukan cuma foto di HP. Lihat contoh isinya di link. | Kerja PPL Bukan Cuma Foto 
 - assets/kit-skp-laporan-penyuluh-2027/copy/v3-pain-bukan-cuma-datang-foto-pulang.json: primary_text 330 karakter (batas 125)
 - assets/kit-renja-2028/copy/i01-sol-before-after-excel.json: primary_text 332 karakter (batas 125)
 - assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json: primary_text 334 karakter (batas 125)
+- assets/kit-belanja-sekolah/copy/i1-isi-sekali.json: primary_text 391 karakter (batas 125)
+- assets/kit-belanja-sekolah/copy/i2-namamu-yang-ditanya.json: primary_text 372 karakter (batas 125)
+- assets/kit-belanja-sekolah/copy/v1-sudah-ada-arkas.json: primary_text 329 karakter (batas 125)
+- assets/kit-belanja-sekolah/copy/v2-baru-ditunjuk-bendahara.json: primary_text 352 karakter (batas 125)

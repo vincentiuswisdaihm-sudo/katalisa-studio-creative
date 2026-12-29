@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-29 12:49 UTC",
+  "generated": "2026-12-29 14:22 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -14,6 +14,30 @@
       "width": 1254,
       "height": 1254,
       "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/cover/v1-sudah-ada-arkas-cover.jpg",
+      "produk": "kit-belanja-sekolah",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.1,
+      "sha256_12": "ea6ce136d047",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/cover/v1-sudah-ada-arkas-cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/cover/v2-baru-ditunjuk-bendahara-cover.jpg",
+      "produk": "kit-belanja-sekolah",
+      "folder": "cover",
+      "type": "image",
+      "size_mb": 0.11,
+      "sha256_12": "b8be29c0309c",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/cover/v2-baru-ditunjuk-bendahara-cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-belanja-sekolah/elements/el01-langkah-pakai.png",
@@ -170,6 +194,56 @@
       "width": 272,
       "height": 300,
       "rasio": "272x300"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/image/i1-isi-sekali.png",
+      "produk": "kit-belanja-sekolah",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 1.11,
+      "sha256_12": "7027315eb0f4",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/image/i1-isi-sekali.png",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/image/i2-namamu-yang-ditanya.png",
+      "produk": "kit-belanja-sekolah",
+      "folder": "image",
+      "type": "image",
+      "size_mb": 0.89,
+      "sha256_12": "8a673ecda683",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/image/i2-namamu-yang-ditanya.png",
+      "width": 1080,
+      "height": 1080,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/video/v1-sudah-ada-arkas.mp4",
+      "produk": "kit-belanja-sekolah",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 4.92,
+      "sha256_12": "ae79abe0e009",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/video/v1-sudah-ada-arkas.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 59.0,
+      "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/video/v2-baru-ditunjuk-bendahara.mp4",
+      "produk": "kit-belanja-sekolah",
+      "folder": "video",
+      "type": "video",
+      "size_mb": 15.17,
+      "sha256_12": "25cf449b7114",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/video/v2-baru-ditunjuk-bendahara.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 42.9,
+      "rasio": "9:16"
     },
     {
       "path": "assets/kit-calk-rekonsiliasi-skpd-2026/cover/v1-pain-satu-meja-menjelaskan-thumb.jpg",
@@ -2024,6 +2098,80 @@
     }
   ],
   "copy": [
+    {
+      "kode": "I1",
+      "nama_ad": "I1 - SOL - Isi Sekali Bukan Ketik Ulang",
+      "produk": "Kit Belanja Barang dan Jasa Sekolah",
+      "primary_text": "Bendahara BOS, satu belanja ATK masih diketik ulang di pesanan, berita acara, dan kuitansi?\n\nKit Belanja Sekolah punya Excel yang diisi sekali per transaksi:\n✅ Data toko, barang, dan harga dipakai di 5 lembar bukti dan kuitansi\n✅ Bukti yang belum ada langsung ditandai\n✅ Contoh terisi SD dan PAUD\n\nPlus 24 dokumen Word siap edit, mengacu Permendikdasmen 15/2026. Lihat contoh isinya di link.",
+      "headline": "Isi Sekali, Berkas Belanja BOS Tersusun",
+      "description": "Excel + 24 Word siap edit",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-belanja-barang-jasa-sekolah-2026",
+      "aset": [
+        "image/i1-isi-sekali.png"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft di LAB 04, belum dipublish",
+      "tanggal": "2026-12-29",
+      "path": "assets/kit-belanja-sekolah/copy/i1-isi-sekali.json",
+      "produk_slug": "kit-belanja-sekolah"
+    },
+    {
+      "kode": "I2",
+      "nama_ad": "I2 - LOSS - Namamu yang Ditanya",
+      "produk": "Kit Belanja Barang dan Jasa Sekolah",
+      "primary_text": "Kepala sekolah, namamu ada di berkas belanja BOS. Bukti mana yang masih kosong, sudah tahu?\n\nKit Belanja Sekolah menunjukkan status bukti tiap transaksi:\n✅ Enam kelompok bukti terlihat di satu papan Excel\n✅ Yang belum ada ditandai per transaksi\n✅ SK tim, uraian tugas, dan berita acara siap edit\n\nLaporan BOSP 2026 paling lambat 31 Januari 2027. Cek contoh isinya di link.",
+      "headline": "Cek Bukti Belanja BOS per Transaksi",
+      "description": "Lihat bukti yang belum ada",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-belanja-barang-jasa-sekolah-2026",
+      "aset": [
+        "image/i2-namamu-yang-ditanya.png"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft di LAB 04, belum dipublish",
+      "tanggal": "2026-12-29",
+      "path": "assets/kit-belanja-sekolah/copy/i2-namamu-yang-ditanya.json",
+      "produk_slug": "kit-belanja-sekolah"
+    },
+    {
+      "kode": "V1",
+      "nama_ad": "V1 - CONTR - Sudah Ada ARKAS",
+      "produk": "Kit Belanja Barang dan Jasa Sekolah",
+      "primary_text": "Sudah pakai ARKAS, tapi berkas belanja di toko sekitar masih dibuat dari nol?\n\nKit Belanja Sekolah membantu berkas belanja di luar SIPLah:\n✅ Lembar pembandingan dan negosiasi\n✅ Surat pesanan dan berita acara serah terima\n✅ Kuitansi lengkap dengan terbilang\n\nARKAS dan SIPLah tetap dipakai seperti biasa. Lihat isi kitnya di link.",
+      "headline": "Berkas Belanja BOS di Luar SIPLah",
+      "description": "Word dan Excel siap edit",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-belanja-barang-jasa-sekolah-2026",
+      "aset": [
+        "video/v1-sudah-ada-arkas.mp4",
+        "cover/v1-sudah-ada-arkas-cover.jpg"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft di LAB 04, belum dipublish",
+      "tanggal": "2026-12-29",
+      "path": "assets/kit-belanja-sekolah/copy/v1-sudah-ada-arkas.json",
+      "produk_slug": "kit-belanja-sekolah"
+    },
+    {
+      "kode": "V2",
+      "nama_ad": "V2 - PAIN - Baru Ditunjuk Bendahara",
+      "produk": "Kit Belanja Barang dan Jasa Sekolah",
+      "primary_text": "Baru ditunjuk jadi bendahara BOS? Belanja kecil dan belanja besar, dokumennya bisa beda.\n\nKit Belanja Sekolah disusun menurut urutan kerjanya:\n✅ Peta jalan: dokumen apa untuk belanja apa\n✅ Contoh transaksi terisi SD dan PAUD\n✅ Checklist enam kelompok bukti\n\n24 dokumen Word dan Excel siap edit, mengacu Permendikdasmen 15/2026. Lihat contohnya di link.",
+      "headline": "Panduan Berkas Belanja Bendahara BOS",
+      "description": "Ada contoh SD dan PAUD",
+      "cta": "LEARN_MORE",
+      "link": "https://katalisa.daekan.id/lp/kit-belanja-barang-jasa-sekolah-2026",
+      "aset": [
+        "video/v2-baru-ditunjuk-bendahara.mp4",
+        "cover/v2-baru-ditunjuk-bendahara-cover.jpg"
+      ],
+      "ai_disclosure": "OPT_IN",
+      "status": "draft di LAB 04, belum dipublish",
+      "tanggal": "2026-12-29",
+      "path": "assets/kit-belanja-sekolah/copy/v2-baru-ditunjuk-bendahara.json",
+      "produk_slug": "kit-belanja-sekolah"
+    },
     {
       "kode": "V5",
       "nama_ad": "V5 · kata senior jangan jadi PPK",
