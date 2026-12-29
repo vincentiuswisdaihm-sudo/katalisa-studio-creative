@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-28 13:44 UTC · 154 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-29 12:49 UTC · 167 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -9,6 +9,24 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | File | Tipe | Rasio | Durasi | Ukuran | Link |
 |---|---|---|---|---|---|
 | `logo/katalisa-symbol.png` | image | 1:1 | - | 1.0 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/_brand/logo/katalisa-symbol.png) |
+
+## kit-belanja-sekolah
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `elements/el01-langkah-pakai.png` | image | 1270x1851 | - | 0.28 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el01-langkah-pakai.png) |
+| `elements/el02-input-transaksi.png` | image | 1947x317 | - | 0.1 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el02-input-transaksi.png) |
+| `elements/el03-cetak-perencanaan.png` | image | 1262x1849 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el03-cetak-perencanaan.png) |
+| `elements/el04-cetak-pembandingan.png` | image | 1262x1849 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el04-cetak-pembandingan.png) |
+| `elements/el05-cetak-negosiasi.png` | image | 1262x1849 | - | 0.14 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el05-cetak-negosiasi.png) |
+| `elements/el06-cetak-surat-pesanan.png` | image | 1262x1849 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el06-cetak-surat-pesanan.png) |
+| `elements/el07-cetak-berita-acara.png` | image | 1262x1849 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el07-cetak-berita-acara.png) |
+| `elements/el08-cetak-kuitansi.png` | image | 1:1 | - | 0.13 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el08-cetak-kuitansi.png) |
+| `elements/el09-papan-bukti.png` | image | 2878x669 | - | 0.11 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el09-papan-bukti.png) |
+| `elements/el10-peta-jalan.png` | image | 1437x1151 | - | 0.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el10-peta-jalan.png) |
+| `elements/el11-checklist-enam-bukti.png` | image | 1125x1183 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el11-checklist-enam-bukti.png) |
+| `elements/img-mockup.png` | image | 1500x900 | - | 0.59 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/img-mockup.png) |
+| `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/logo.png) |
 
 ## kit-calk-rekonsiliasi-skpd-2026
 
@@ -285,6 +303,6 @@ Bukan cuma foto di HP. Lihat contoh isinya di link. | Kerja PPL Bukan Cuma Foto 
 - assets/kit-hps-ppk/copy/v6-paket-balik-dari-ukpbj.json: primary_text 267 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v8-baru-dapat-sk-ppk.json: primary_text 409 karakter (batas 125)
 - assets/kit-hps-ppk/copy/v9-se-lkpp-6-2026-persiapan-2027.json: primary_text 422 karakter (batas 125)
+- assets/kit-skp-laporan-penyuluh-2027/copy/v3-pain-bukan-cuma-datang-foto-pulang.json: primary_text 330 karakter (batas 125)
 - assets/kit-renja-2028/copy/i01-sol-before-after-excel.json: primary_text 332 karakter (batas 125)
 - assets/kit-renja-2028/copy/i02-prod-grid-isi-kit.json: primary_text 334 karakter (batas 125)
-- assets/kit-skp-laporan-penyuluh-2027/copy/v3-pain-bukan-cuma-datang-foto-pulang.json: primary_text 330 karakter (batas 125)
