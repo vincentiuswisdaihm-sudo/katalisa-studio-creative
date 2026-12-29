@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-29 14:22 UTC · 173 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-29 15:01 UTC · 178 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -29,6 +29,11 @@ Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), 
 | `elements/el11-checklist-enam-bukti.png` | image | 1125x1183 | - | 0.17 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/el11-checklist-enam-bukti.png) |
 | `elements/img-mockup.png` | image | 1500x900 | - | 0.59 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/img-mockup.png) |
 | `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/logo.png) |
+| `elements/paud02-pembanding-harga.png` | image | 1518x1711 | - | 0.16 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud02-pembanding-harga.png) |
+| `elements/paud03-surat-pesanan.png` | image | 1518x2123 | - | 0.18 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud03-surat-pesanan.png) |
+| `elements/paud04-berita-acara.png` | image | 1518x2123 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud04-berita-acara.png) |
+| `elements/paud05-kuitansi.png` | image | 1:1 | - | 0.15 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud05-kuitansi.png) |
+| `elements/paud06-papan-bukti.png` | image | 2263x469 | - | 0.08 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud06-papan-bukti.png) |
 | `image/i1-isi-sekali.png` | image | 1:1 | - | 1.11 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/image/i1-isi-sekali.png) |
 | `image/i2-namamu-yang-ditanya.png` | image | 1:1 | - | 0.89 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/image/i2-namamu-yang-ditanya.png) |
 | `video/v1-sudah-ada-arkas.mp4` | video | 9:16 | 59.0 dtk | 4.92 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/video/v1-sudah-ada-arkas.mp4) |

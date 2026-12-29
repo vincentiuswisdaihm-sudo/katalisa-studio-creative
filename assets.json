@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-29 14:22 UTC",
+  "generated": "2026-12-29 15:01 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -194,6 +194,66 @@
       "width": 272,
       "height": 300,
       "rasio": "272x300"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/elements/paud02-pembanding-harga.png",
+      "produk": "kit-belanja-sekolah",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.16,
+      "sha256_12": "d2fe6a086938",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud02-pembanding-harga.png",
+      "width": 1518,
+      "height": 1711,
+      "rasio": "1518x1711"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/elements/paud03-surat-pesanan.png",
+      "produk": "kit-belanja-sekolah",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.18,
+      "sha256_12": "d1d73aa903b1",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud03-surat-pesanan.png",
+      "width": 1518,
+      "height": 2123,
+      "rasio": "1518x2123"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/elements/paud04-berita-acara.png",
+      "produk": "kit-belanja-sekolah",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.15,
+      "sha256_12": "66717b8025b5",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud04-berita-acara.png",
+      "width": 1518,
+      "height": 2123,
+      "rasio": "1518x2123"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/elements/paud05-kuitansi.png",
+      "produk": "kit-belanja-sekolah",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.15,
+      "sha256_12": "21373b329042",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud05-kuitansi.png",
+      "width": 1518,
+      "height": 1516,
+      "rasio": "1:1"
+    },
+    {
+      "path": "assets/kit-belanja-sekolah/elements/paud06-papan-bukti.png",
+      "produk": "kit-belanja-sekolah",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.08,
+      "sha256_12": "df7b8276bcb7",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-belanja-sekolah/elements/paud06-papan-bukti.png",
+      "width": 2263,
+      "height": 469,
+      "rasio": "2263x469"
     },
     {
       "path": "assets/kit-belanja-sekolah/image/i1-isi-sekali.png",
