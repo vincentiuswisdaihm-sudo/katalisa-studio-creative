@@ -1,6 +1,6 @@
 # Index Aset Katalisa Studio Creative
 
-_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-29 15:01 UTC · 178 aset. Jangan edit manual._
+_Dibuat otomatis oleh `scripts/build_index.py` · 2026-12-29 22:54 UTC · 189 aset. Jangan edit manual._
 
 Klik kanan link **raw** → salin. Link ini direct file (bukan halaman GitHub), bisa ditempel ke Meta (upload via URL) selama repo publik.
 
@@ -162,6 +162,22 @@ Kit HPS & Persiapan Pengadaan PPK berisi:
 | `video/r01-ugc-januari-fullbook.mp4` | video | 9:16 | 30.0 dtk | 19.2 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/r01-ugc-januari-fullbook.mp4) |
 | `video/v02-flat-explainer-musim-tumpuk-januari.mp4` | video | 9:16 | 58.5 dtk | 4.73 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v02-flat-explainer-musim-tumpuk-januari.mp4) |
 | `video/v05-office-drama-ditanya-pimpinan.mp4` | video | 9:16 | 49.7 dtk | 9.32 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-lkjip-opd/video/v05-office-drama-ditanya-pimpinan.mp4) |
+
+## kit-pdss-snbp-2027
+
+| File | Tipe | Rasio | Durasi | Ukuran | Link |
+|---|---|---|---|---|---|
+| `elements/img-mockup.png` | image | 1075x716 | - | 0.44 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/img-mockup.png) |
+| `elements/logo.png` | image | 272x300 | - | 0.03 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/logo.png) |
+| `elements/pd01-status-belum-siap.png` | image | 2254x981 | - | 0.18 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd01-status-belum-siap.png) |
+| `elements/pd02-nilai-semester-kosong.png` | image | 4309x641 | - | 0.27 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd02-nilai-semester-kosong.png) |
+| `elements/pd03-seri-kursi-terakhir.png` | image | 4347x557 | - | 0.29 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd03-seri-kursi-terakhir.png) |
+| `elements/pd04-status-seri.png` | image | 2254x981 | - | 0.18 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd04-status-seri.png) |
+| `elements/pd05-rekap-peringkat.png` | image | 4285x961 | - | 0.43 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd05-rekap-peringkat.png) |
+| `elements/pd06-cek-kuota-selisih.png` | image | 2254x1371 | - | 0.23 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd06-cek-kuota-selisih.png) |
+| `elements/pd07-sop-keberatan.png` | image | 1452x1676 | - | 0.3 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd07-sop-keberatan.png) |
+| `elements/pd08-sop-pengumuman.png` | image | 1452x2290 | - | 0.5 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd08-sop-pengumuman.png) |
+| `elements/pd09-berita-acara.png` | image | 1452x1648 | - | 0.24 MB | [raw](https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd09-berita-acara.png) |
 
 ## kit-pph21-des2026
 

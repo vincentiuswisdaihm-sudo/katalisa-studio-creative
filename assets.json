@@ -1,7 +1,7 @@
 {
   "repo": "vincentiuswisdaihm-sudo/katalisa-studio-creative",
   "branch": "main",
-  "generated": "2026-12-29 15:01 UTC",
+  "generated": "2026-12-29 22:54 UTC",
   "assets": [
     {
       "path": "assets/_brand/logo/katalisa-symbol.png",
@@ -867,6 +867,138 @@
       "height": 1920,
       "duration_s": 49.7,
       "rasio": "9:16"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/img-mockup.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.44,
+      "sha256_12": "426cdfff18e6",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/img-mockup.png",
+      "width": 1075,
+      "height": 716,
+      "rasio": "1075x716"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/logo.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.03,
+      "sha256_12": "940549985338",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/logo.png",
+      "width": 272,
+      "height": 300,
+      "rasio": "272x300"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd01-status-belum-siap.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.18,
+      "sha256_12": "9dc3aa6367d8",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd01-status-belum-siap.png",
+      "width": 2254,
+      "height": 981,
+      "rasio": "2254x981"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd02-nilai-semester-kosong.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.27,
+      "sha256_12": "bafb9610a997",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd02-nilai-semester-kosong.png",
+      "width": 4309,
+      "height": 641,
+      "rasio": "4309x641"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd03-seri-kursi-terakhir.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.29,
+      "sha256_12": "7a09464773b1",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd03-seri-kursi-terakhir.png",
+      "width": 4347,
+      "height": 557,
+      "rasio": "4347x557"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd04-status-seri.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.18,
+      "sha256_12": "b3f79e0f8407",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd04-status-seri.png",
+      "width": 2254,
+      "height": 981,
+      "rasio": "2254x981"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd05-rekap-peringkat.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.43,
+      "sha256_12": "e1df20017a4a",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd05-rekap-peringkat.png",
+      "width": 4285,
+      "height": 961,
+      "rasio": "4285x961"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd06-cek-kuota-selisih.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.23,
+      "sha256_12": "a1c3c294a63e",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd06-cek-kuota-selisih.png",
+      "width": 2254,
+      "height": 1371,
+      "rasio": "2254x1371"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd07-sop-keberatan.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.3,
+      "sha256_12": "bf3354969bdf",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd07-sop-keberatan.png",
+      "width": 1452,
+      "height": 1676,
+      "rasio": "1452x1676"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd08-sop-pengumuman.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.5,
+      "sha256_12": "2f6a60d25ca3",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd08-sop-pengumuman.png",
+      "width": 1452,
+      "height": 2290,
+      "rasio": "1452x2290"
+    },
+    {
+      "path": "assets/kit-pdss-snbp-2027/elements/pd09-berita-acara.png",
+      "produk": "kit-pdss-snbp-2027",
+      "folder": "elements",
+      "type": "image",
+      "size_mb": 0.24,
+      "sha256_12": "3173e9516b73",
+      "raw_url": "https://raw.githubusercontent.com/vincentiuswisdaihm-sudo/katalisa-studio-creative/main/assets/kit-pdss-snbp-2027/elements/pd09-berita-acara.png",
+      "width": 1452,
+      "height": 1648,
+      "rasio": "1452x1648"
     },
     {
       "path": "assets/kit-pph21-des2026/cover/v06-bonus-minus-cover.png",
